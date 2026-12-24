@@ -1,0 +1,11 @@
+core 516
+cpu 1760
+onnx 2633
+quant 22+5_échecs
+ops 1183
+lourd 3
+exp 293
+autres 6
+zooreste 20
+zoo 1
+geants ?

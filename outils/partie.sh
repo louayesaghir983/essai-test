@@ -15,7 +15,8 @@ une(){ i=$1; a=$SECONDS
     zoo)    m=onnx; M=(ConvNeXt 3dUNet); A=(test_model_zoo.py -k "test_forward and ${M[$i]}") ;; # un modèle par part
     zooreste) m=onnx; A=(test_model_zoo.py -k 'not (test_forward and (ConvNeXt or 3dUNet))') ;;
     exp)    m=export_cpp; A=(test_export.py) ;;
-    autres) m=export_cpp; A=(test_legacy_export.py test_target_exports.py) ;;
+    # tous les autres fichiers, y compris ceux ajoutés par le correctif testé
+    autres) m=export_cpp; A=($(cd "$R/aidge/aidge_export_cpp/aidge_export_cpp/unit_tests" && ls test_*.py | grep -vxE 'test_(operators|export|examples|sbc_benchmark)\.py')) ;;
     *) echo "suite inconnue : $s"; return 2 ;;
   esac
   d=$R/.cbuild/tests/run/$s-$i; rm -rf "$d"; mkdir -p "$d/tmp"; cp -r "$R/aidge/aidge_$m/aidge_$m/unit_tests" "$d/$m"; cd "$d/$m" || return 2

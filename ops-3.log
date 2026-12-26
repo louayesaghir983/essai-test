@@ -1,0 +1,66 @@
+...........s...s...xx.x.............x.s.......                           [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-3/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-3/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+test_operators.py::test_ok[MaxPool_attributes.kernel.square.[2,2]]
+test_operators.py::test_ok[MaxPool_attributes.stride.non_uniform.[2,3]]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:60: RuntimeWarning: divide by zero encountered in divide
+    f"rtol = {np.sum(np.abs(np.subtract(actual, expected)/expected))/equality.size}, "
+
+test_operators.py::test_ok[MaxPool_attributes.kernel.square.[2,2]]
+test_operators.py::test_ok[MaxPool_attributes.stride.non_uniform.[2,3]]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:73: RuntimeWarning: divide by zero encountered in scalar divide
+    f"\t| rdiff={np.abs((actual_val - expected_val)/expected_val):.5E}"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+39 passed, 3 skipped, 4 xfailed, 6 warnings in 530.49s (0:08:50)
+tten applied in 0.000012 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveIdempotent
+[[94mNOTICE[0m] - RemoveIdempotent applied in 0.000044 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveSilentQuantizers
+[[94mNOTICE[0m] - RemoveSilentQuantizers applied in 0.000525 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Applying recipe: ConvertReduceMeanGlobalAveragePooling
+[[94mNOTICE[0m] - ConvertReduceMeanGlobalAveragePooling applied in 0.000008 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveIdentity
+[[94mNOTICE[0m] - RemoveIdentity applied in 0.000016 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Applying recipe: FuseDuplicateProducers
+[[94mNOTICE[0m] - FuseDuplicateProducers applied in 0.000011 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[31mERROR[0m] - Assertion failed: kernelDim != 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/AvgPooling.cpp:119

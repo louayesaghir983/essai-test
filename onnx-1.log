@@ -1,0 +1,85 @@
+........................................................................ [  9%]
+........................................................................ [ 18%]
+..................................................x................... [ 27%]
+.................x..x...xxxx...xxxxxxxx.............xxxx......x........s [ 37%]
+..xxx...xxxx.....xx.sxxx...x..............ssx........................... [ 46%]
+............................................xx.xxx.xxxxxx.............xx [ 56%]
+........x.....x...........xxxxx...x.......................xxx........... [ 65%]
+...............................................................x....xx.x [ 74%]
+x..xxxx.xx.xxxxxxx........xxx..x..............xx.xxxxx..xxxx......s.x.xs [ 84%]
+.............xx.........s....x.......................................... [ 93%]
+.....x..x.x..ssss........................x......                         [100%]
+=============================== warnings summary ===============================
+onnx_cleaner_models/fuse_bn.py:43
+onnx_cleaner_models/fuse_bn.py:43
+onnx_cleaner_models/fuse_bn.py:43
+onnx_cleaner_models/fuse_bn.py:43
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/onnx-1/onnx/onnx_cleaner_models/fuse_bn.py:43: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+    torch.onnx.export(
+
+../../../../../../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/exporter/_compat.py:112
+../../../../../../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/exporter/_compat.py:112
+../../../../../../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/exporter/_compat.py:112
+../../../../../../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/exporter/_compat.py:112
+../../../../../../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/exporter/_compat.py:112
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/exporter/_compat.py:112: DeprecationWarning: from_dynamic_axes_to_dynamic_shapes is deprecated and will be removed in a future release. This function converts 'dynamic_axes' format (including custom axis names) to 'dynamic_shapes' format. Instead of relying on this conversion, provide 'dynamic_shapes' directly with custom names.
+    _dynamic_shapes.from_dynamic_axes_to_dynamic_shapes(
+
+onnx_cleaner_models/fuse_gelu.py:26
+onnx_cleaner_models/fuse_gelu.py:26
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/onnx-1/onnx/onnx_cleaner_models/fuse_gelu.py:26: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+    torch.onnx.export(
+
+../../../../../../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/torchscript_exporter/utils.py:218: 15 warnings
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/onnx/_internal/torchscript_exporter/utils.py:218: DeprecationWarning: The feature will be removed. Please remove usage of this function
+    setup_onnx_logging(verbose) as log_ctx,
+
+onnx_cleaner_models/fuse_layernorm.py:51: 12 warnings
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/onnx-1/onnx/onnx_cleaner_models/fuse_layernorm.py:51: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+    torch.onnx.export(
+
+onnx_cleaner_models/fuse_matmul_add.py:32
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/onnx-1/onnx/onnx_cleaner_models/fuse_matmul_add.py:32: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+    torch.onnx.export(
+
+onnx_cleaner_models/constant_shape_fold.py:44
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/onnx-1/onnx/onnx_cleaner_models/constant_shape_fold.py:44: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+    torch.onnx.export(
+
+onnx_cleaner_models/constant_shape_fold.py:18
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/onnx-1/onnx/onnx_cleaner_models/constant_shape_fold.py:18: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+    assert C % self.groups == 0, "Channels must be divisible by groups"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+655 passed, 11 skipped, 100 xfailed, 41 warnings, 2 subtests passed in 124.96s (0:02:04)
+ because output dims are data dependent on input#1
+[[33mWARNING[0m] - Unsqueeze : unable to forwardDims() because output dims are data dependent on input#1
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[31mERROR[0m] - Assertion failed: outID < mIdInChildren.size() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/graph/Node.cpp:406
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - The ONNX file is valid.
+[[94mNOTICE[0m] - Loaded node [[1m[3moutput[0m] of type [[1m[3mCumSum[0m] as a GenericOperator.
+[[94mNOTICE[0m] - GenericOperator::setBackend(): using the provided generic implementation.
+[[94mNOTICE[0m] - Loaded node [[1m[3moutput[0m] of type [[1m[3mCumSum[0m] as a GenericOperator.
+[[94mNOTICE[0m] - Loaded node [[1m[3moutput[0m] of type [[1m[3mCumSum[0m] as a GenericOperator.
+[[94mNOTICE[0m] - GenericOperator::setBackend(): using the provided generic implementation.
+[[94mNOTICE[0m] - Loaded node [[1m[3moutput[0m] of type [[1m[3mCumSum[0m] as a GenericOperator.
+[[94mNOTICE[0m] - GenericOperator::setBackend(): using the provided generic implementation.
+[[94mNOTICE[0m] - Loaded node [[1m[3moutput[0m] of type [[1m[3mCumSum[0m] as a GenericOperator.
+[[94mNOTICE[0m] - GenericOperator::setBackend(): using the provided generic implementation.
+[[33mWARNING[0m] - Split_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Split_Op: unable to forwardDims() because output dims are data dependent on input#1

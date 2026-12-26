@@ -1,0 +1,23 @@
+........................................................................ [ 26%]
+.............................. [ 36%]
+.................................. [ 49%]
+........................................................................ [ 75%]
+....................................................................     [100%]
+276 passed, 7496 subtests passed in 25.76s
+) to connect to all previous output nodes (3)
+[[31mERROR[0m] - Assertion failed: tensorImpl in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/python_binding/data/pybind_Tensor.cpp:1866
+[[31mERROR[0m] - Assertion failed: tensorImpl in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/python_binding/data/pybind_Tensor.cpp:1866
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node feature_feature_4_Relu (of
+[[33mWARNING[0m]   type ReLU) to connect to all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node feature_feature_5_MaxPool
+[[33mWARNING[0m]   (of type MaxPooling2D) to connect to all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_1_Gemm (of type FC) to connect to all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_2_Relu (of type ReLU) to connect to all previous output nodes (3)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_3_Gemm (of type FC) to connect to all previous output nodes (3)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_4_Relu (of type ReLU) to connect to all previous output nodes (3)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_5_Gemm (of type FC) to connect to all previous output nodes (3)

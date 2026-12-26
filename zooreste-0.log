@@ -1,0 +1,55 @@
+....................                                                     [100%]
+=============================== warnings summary ===============================
+test_model_zoo.py:226
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/zooreste-0/onnx/test_model_zoo.py:226: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.integration
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+20 passed, 2 deselected, 1 warning in 46.64s
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded LeNet.onnx successfully
+[[94mNOTICE[0m]   (sha256:0a8226f3c03db39c1d171ea5abd1d07a3bb58e71521ca00ec7cf0475cc63ec36).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded MobileNetv1.onnx successfully
+[[94mNOTICE[0m]   (sha256:b19e3fd4ae6260612561859ca38cf73a768d6e3b9d0ecee449f87f45157a8399).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded MobileNetv2.onnx successfully
+[[94mNOTICE[0m]   (sha256:c1c513582d56afceff8516c73804e484c81c6a830712ab6d682253f4a3cd042f).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded MobileNetv3-Small.onnx successfully
+[[94mNOTICE[0m]   (sha256:04b62adcd5b469e9b40b3439f092c814a57dc58554506d5704401060bf1b5065).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded ResNet18.onnx successfully
+[[94mNOTICE[0m]   (sha256:ce086d1e1c1cef257e07e4ea4a8d4663b76fb194e64946907547dd5673793075).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded ResNet50.onnx successfully
+[[94mNOTICE[0m]   (sha256:358c5906f4057cfff3506a63bcf7b502e69e566bdaa9ea598466fe002c3bd3fa).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded ConvNeXt.onnx successfully
+[[94mNOTICE[0m]   (sha256:af9998c4d321e4088af81155107e214ec38e75cf0bac5befb130f51a212f9fc2).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded 3dUNet.onnx successfully
+[[94mNOTICE[0m]   (sha256:a464fd8357b2f769bf32d1eaa8579bc3499a10255150c9f0eff0e6b14baebaca).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded dinov2.onnx successfully
+[[94mNOTICE[0m]   (sha256:de39eb5ad22220832a39454a1033047ea37d468cf7d621b7d5d042104d012716).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded vgg16.onnx successfully
+[[94mNOTICE[0m]   (sha256:dac2ab9ffaa6032aec4cf0e57fab06232868ed305e8d8bace5db004e0f84c632).
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded YOLOv8m.onnx successfully
+[[94mNOTICE[0m]   (sha256:9adc89505bf39b5a6ebdd6d94bf49619db4c23aeb6a81db315020c4c198440eb).
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Split_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Split_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Split_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Inputs (0) and output (0) must have the same DataFormat
+[[33mWARNING[0m] - Inputs (0) and output (0) must have the same DataFormat

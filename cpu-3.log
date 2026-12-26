@@ -1,0 +1,20 @@
+.............................................x........................ [ 15%]
+..........................................s............................. [ 31%]
+.............................xxxxx...x....................s............. [ 47%]
+...............................s.......s..........s..................... [ 63%]
+.........ss...............................x............................. [ 80%]
+................................s.s............x.xx..x...s........s..... [ 96%]
+.....s...........                                                        [100%]
+423 passed, 12 skipped, 12 xfailed, 2 subtests passed in 116.53s (0:01:56)
+eProducers applied in 0.000012 seconds
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mResize_0[0m - ([1m[3mResize[0m)]
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mResize_0[0m - ([1m[3mResize[0m)]
+[[31mERROR[0m] - Assertion failed: input0DataPresent in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_backend_cpu/src/operator/ResizeImpl.cpp:39
+[[31mERROR[0m] - Assertion failed: axis >= 0 && axis < rank in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Scatter.cpp:69
+[[33mWARNING[0m] - Slice_Op: `Axes` are not provided, slicing will be applied on all axes.
+[[31mERROR[0m] - Assertion failed: nbAxes == startsSize && nbAxes == endsSize && nbAxes == stepsSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Slice.cpp:241
+[[31mERROR[0m] - Assertion failed: nbAxes == startsSize && nbAxes == endsSize && nbAxes == stepsSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Slice.cpp:241
+[[31mERROR[0m] - Assertion failed: step != 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Slice.cpp:295
+[[31mERROR[0m] - Assertion failed: getInput(1)->dtype() == DataType::Int64 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/TopK.cpp:68
+[[31mERROR[0m] - Undefined mandatory input#2 for node [[1m[3m[0m - ([1m[3mWhere[0m)]
+[[31mERROR[0m] - Undefined mandatory input#2 for node [[1m[3mWhere_0[0m - ([1m[3mWhere[0m)]

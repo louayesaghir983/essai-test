@@ -1,0 +1,48 @@
+.............................                                         [100%]
+graine : crc32(nom) + 0
+29 passed, 3 subtests passed in 200.03s (0:03:20)
+ing consumers: ["input (Identity#0)"].
+[[33mWARNING[0m] - Output #0 of Node lstm_wi[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_rc[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_ri[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_wf[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_wo[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_ro[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_wc[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Output #0 of Node lstm_rf[Producer] has 'default' dformat and a dimension > 1 (dims =
+[[33mWARNING[0m]   [16, 16]), which may lead to undefined behavior.
+[[33mWARNING[0m] - Remaining consumers: ["input (Identity#0)"].
+[[94mNOTICE[0m] - Generated memory management info at: LSTM_Stateful_Batch_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: And_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: MaxLarger_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: MatMul_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: Pad2DMismatch_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: ReduceMinSeveralAxes_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node slice (of type Slice) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Slice_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: SoftmaxAxis2_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[33mWARNING[0m] - Transpose: specified output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: SubSimpleBroadcast_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unfold2d (of type Unfold2D) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: unfold2d_5_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

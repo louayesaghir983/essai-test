@@ -1,0 +1,860 @@
+Randomness seeded to: 3240671145
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(i)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/SplitImpl.cpp:48
+nbUnicity = 0/100
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/ConcatImpl.cpp:37
+[[31mERROR[0m] - Assertion failed: false in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:100
+[[31mERROR[0m] - Assertion failed: dims0[dims_size - 1] == dims1[dims_size - 2] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:70
+[[31mERROR[0m] - Assertion failed: dims0[dims_size - 1] == dims1[dims_size - 2] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:70
+[[31mERROR[0m] - Assertion failed: dims0[dims_size - 1] == dims1[dims_size - 2] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:70
+[[31mERROR[0m] - Assertion failed: dims0[dims_size - 1] == dims1[dims_size - 2] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:70
+[[31mERROR[0m] - Assertion failed: dims0[dims_size - 1] == dims1[dims_size - 2] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:70
+[[31mERROR[0m] - Assertion failed: (dims0[i] == dims1[i]) || (dims0[i] == 1) || (dims1[i] == 1) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:78
+[[33mWARNING[0m] - GenericOperator: cannot infer output types, no InferTypeFunc function provided.
+[[31mERROR[0m] - Unable to forward data type for node  (of type Conv)
+[[33mWARNING[0m] - Unable to forward data type (circular dependency and/or wrong dimensions and/or data
+[[33mWARNING[0m]   dependent dimension?). Unable to compute output data type for nodes [" (ElemWise)", "
+[[33mWARNING[0m]   (Conv)"].
+nbClonedWithDelete = 0/100
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/ReshapeImpl.cpp:30
+[[31mERROR[0m] - Assertion failed: newSize == mSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:1846
+[[31mERROR[0m] - Assertion failed: newSize == mSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:1846
+[[31mERROR[0m] - Assertion failed: newSize == mSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:1846
+[[31mERROR[0m] - Assertion failed: newSize == mSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:1846
+[[31mERROR[0m] - Assertion failed: newSize == mSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:1846
+[[31mERROR[0m] - Assertion failed: delta != 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Range.cpp:85
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old11 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old21 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old12 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old22 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old_input in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[34mINFO[0m] - Node other1 of type Other
+[[34mINFO[0m] - Node other2 of type Other
+[[34mINFO[0m] - Node new1 of type Producer
+[[34mINFO[0m] - Node new2 of type Producer
+[[34mINFO[0m] - Node new3 of type New
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - Could not replace the following configuration: inputs 2 -> 2, outputs 2 -> 1. Checkout
+[[33mWARNING[0m]   auto-generated failed_replace_*_graph.mmd files.
+[[33mWARNING[0m] - No Node named new in the current GraphView test_graph.
+[[33mWARNING[0m] - Discrepancy between the number of input/output of the graph to replace.
+[[33mWARNING[0m]   	- OLD NB INPUTS: 1 - NEW NB INPUTS 2
+[[33mWARNING[0m]   	- OLD NB OUTPUTS: 2 - NEW NB OUTPUTS 1
+[[33mWARNING[0m] - No Node named new in the current GraphView test_graph.
+[[33mWARNING[0m] - Could not replace the following configuration: inputs 3 -> 2, outputs 2 -> 2. Checkout
+[[33mWARNING[0m]   auto-generated failed_replace_*_graph.mmd files.
+[[33mWARNING[0m] - No Node named new1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named new2 in the current GraphView test_graph.
+[[33mWARNING[0m] - Could not replace the following configuration: inputs 2 -> 2, outputs 3 -> 2. Checkout
+[[33mWARNING[0m]   auto-generated failed_replace_*_graph.mmd files.
+[[33mWARNING[0m] - No Node named new1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named new2 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old1 in the current GraphView test_graph.
+[[33mWARNING[0m] - No Node named old2 in the current GraphView test_graph.
+[[31mERROR[0m] - Assertion failed: coords.size() == dimensions.size() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3143
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[[31mERROR[0m] - Assertion failed: coordinates[i] < mDims[i] in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:3190
+[]
+42
+[ 1]
+[ 1, 2, 3, 4, 5, 6]
+[[ 1, 2],
+ [ 3, 4],
+ [ 5, 6]]
+[[[ 1, 2],
+  [ 3, 4]],
+
+ [[ 5, 6],
+  [ 7, 8]]]
+[[[[  1,  2],
+   [  3,  4]],
+
+  [[  5,  6],
+   [  7,  8]]],
+
+ [[[ 11, 12],
+   [ 13, 14]],
+
+  [[ 15, 16],
+   [ 17, 18]]]]
+[[31mERROR[0m] - Assertion failed: it != ignoredInputs.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/graph/GraphView.cpp:599
+[[ -5, -6,  7],
+ [ -5, -6,  7]]
+[[94mNOTICE[0m] - Slice_Op: empty slice detected on axis 1, (Start, End, Step) = (0, 0, 1)
+[[94mNOTICE[0m] - Slice_Op: empty slice detected on axis 1, (Start, End, Step) = (3, 1, 1)
+[[31mERROR[0m] - Assertion failed: op.getInput(1)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/MemorizeImpl.cpp:83
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/MemorizeImpl.cpp:97
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/ExpandImpl.cpp:58
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/TransposeImpl.cpp:26
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[34mINFO[0m] - op gradient 0 at end of backward() : [[ 1.00000, 1.00000, 1.00000],
+[[34mINFO[0m]    [ 1.00000, 1.00000, 1.00000]]
+[[34mINFO[0m] - op gradient 0 at end of backward() : [ 2.00000, 2.00000, 2.00000]
+[[34mINFO[0m] - Grad for input 1 : [ 2.00000, 2.00000, 2.00000]
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[34mINFO[0m] - op gradient 0 at end of backward() : [  7.00000,  9.00000, 11.00000]
+[[34mINFO[0m] - op gradient 0 at end of backward() : [[ 1.00000, 2.00000, 3.00000],
+[[34mINFO[0m]    [ 4.00000, 5.00000, 6.00000]]
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[34mINFO[0m] - op gradient 0 at end of backward() : [[  6.00000],
+[[34mINFO[0m]    [ 15.00000]]
+[[34mINFO[0m] - op gradient 0 at end of backward() : [[ 17.00000, 19.00000, 21.00000]]
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 2 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node feature_feature_4_Relu (of
+[[33mWARNING[0m]   type ReLU) to connect to all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node feature_feature_5_MaxPool
+[[33mWARNING[0m]   (of type MaxPooling2D) to connect to all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node  (of type FC) to connect to
+[[33mWARNING[0m]   all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_2_Relu (of type ReLU) to connect to all previous output nodes (3)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node  (of type FC) to connect to
+[[33mWARNING[0m]   all previous output nodes (3)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node
+[[33mWARNING[0m]   classifier_classifier_4_Relu (of type ReLU) to connect to all previous output nodes (3)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node  (of type FC) to connect to
+[[33mWARNING[0m]   all previous output nodes (3)
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [32], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [32], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [64], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [64], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [10], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [10], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NHWC for Tensor of dimensions [64], ignoring.
+[[34mINFO[0m] - Cannot set DataFormat NCHW for Tensor of dimensions [64], ignoring.
+[[33mWARNING[0m] - No Node named relu1 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu2 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu4 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu5 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu1 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu2 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu3 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu4 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu6 in the current GraphView .
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 0 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 0 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 0 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 0 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 0 matches for the query
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/StackImpl.cpp:69
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/GatherImpl.cpp:33
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [3]
+[[33mWARNING[0m] - dims_to_unsqueeze : [3]
+[[33mWARNING[0m] - tensor dims : [8, 9, 9]
+[[33mWARNING[0m] - dims_out : [8, 9, 9, 1]
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [3]
+[[33mWARNING[0m] - dims_to_unsqueeze : [3]
+[[33mWARNING[0m] - tensor dims : [7, 1, 5, 3, 5, 3]
+[[33mWARNING[0m] - dims_out : [7, 1, 5, 1, 3, 5, 3]
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [0, 1, 0, 6, 12, 7]
+[[33mWARNING[0m] - dims_to_unsqueeze : [0, 1, 0, 6, 12, 7]
+[[33mWARNING[0m] - tensor dims : [8, 9, 9, 9, 9, 1, 5]
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [0, 0]
+[[33mWARNING[0m] - dims_to_unsqueeze : [0, 0]
+[[33mWARNING[0m] - tensor dims : [3]
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [4, 0, 3, 9, 6, 0, 7]
+[[33mWARNING[0m] - dims_to_unsqueeze : [4, 0, 3, 9, 6, 0, 7]
+[[33mWARNING[0m] - tensor dims : [8, 7]
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [4, 0, 1, 2, 2, 3]
+[[33mWARNING[0m] - dims_to_unsqueeze : [4, 0, 1, 2, 2, 3]
+[[33mWARNING[0m] - tensor dims : [3]
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [1, 1, 13, 6, 3, 16, 12, 2]
+[[33mWARNING[0m] - dims_to_unsqueeze : [1, 1, 13, 6, 3, 16, 12, 2]
+[[33mWARNING[0m] - tensor dims : [6, 8, 1, 9, 7, 10, 6]
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [-1, 2]
+[[33mWARNING[0m] - dims_to_unsqueeze : [-1, 2]
+[[33mWARNING[0m] - tensor dims : [4, 1]
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [7]
+[[33mWARNING[0m] - dims_to_unsqueeze : [7]
+[[33mWARNING[0m] - tensor dims : [9, 7, 1, 3, 6, 7, 5]
+[[33mWARNING[0m] - dims_out : [9, 7, 1, 3, 6, 7, 5, 1]
+[[33mWARNING[0m] - raw dims_to_unsqueeze : [0]
+[[33mWARNING[0m] - dims_to_unsqueeze : [0]
+[[33mWARNING[0m] - tensor dims : [3, 3, 1, 2, 8, 5]
+[[33mWARNING[0m] - dims_out : [1, 3, 3, 1, 2, 8, 5]
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/TileImpl.cpp:37
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[34mINFO[0m] - Lapicque node name 
+[[34mINFO[0m] - Lapicque constructor
+[[34mINFO[0m] - Lapicque node name 
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[34mINFO[0m] - Micrograph contains node spkgru_input of type Identity 
+[[34mINFO[0m] - Micrograph contains node spkgru_isyn of type Memorize 
+[[34mINFO[0m] - Micrograph contains node spkgru_potential of type Memorize 
+[[34mINFO[0m] - Micrograph contains node spkgru_spike of type Memorize 
+[[34mINFO[0m] - Micrograph contains node spkgru_wz of type FC 
+[[34mINFO[0m] - Micrograph contains node spkgru_wz_w of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_wz_b of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_wi of type FC 
+[[34mINFO[0m] - Micrograph contains node spkgru_wi_w of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_wi_b of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_uz of type FC 
+[[34mINFO[0m] - Micrograph contains node spkgru_uz_w of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_uz_b of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_ui of type FC 
+[[34mINFO[0m] - Micrograph contains node spkgru_ui_w of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_ui_b of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_shape of type Shape 
+[[34mINFO[0m] - Micrograph contains node spkgru_cstshape of type ConstantOfShape 
+[[34mINFO[0m] - Micrograph contains node spkgru_alpha of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_mul1 of type Mul 
+[[34mINFO[0m] - Micrograph contains node spkgru_add1 of type Add 
+[[34mINFO[0m] - Micrograph contains node spkgru_add2 of type Add 
+[[34mINFO[0m] - Micrograph contains node spkgru_add3 of type Add 
+[[34mINFO[0m] - Micrograph contains node sigma of type Sigmoid 
+[[34mINFO[0m] - Micrograph contains node spkgru_mul2 of type Mul 
+[[34mINFO[0m] - Micrograph contains node spkgru_mul3 of type Mul 
+[[34mINFO[0m] - Micrograph contains node spkgru_sub1 of type Sub 
+[[34mINFO[0m] - Micrograph contains node spkgruone of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_add4 of type Add 
+[[34mINFO[0m] - Micrograph contains node spikGru_uth of type Producer 
+[[34mINFO[0m] - Micrograph contains node spkgru_resetmul of type Mul 
+[[34mINFO[0m] - Micrograph contains node spkgru_resetmin of type Sub 
+[[34mINFO[0m] - Micrograph contains node spkgru_thresholddiff of type Sub 
+[[34mINFO[0m] - Micrograph contains node spkgru_hs of type Heaviside 
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-2,1], got 8.
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #3 in [3, 5, 5, 5, 1]
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-1,0], got 3.
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #3 in [4, 1, 1, 3, 3, 5, 5]
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-7,6], got -2.
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-4,3], got -1.
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #6 in [3, 2, 1, 2, 0, 2, 4]
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-4,3], got -5.
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #4 in [1, 5, 4, 3, 5]
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-1,0], got 6.
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 0µs
+[[34mINFO[0m] - Number of operations : 0
+[[34mINFO[0m] - Operation / µs = -nan
+[[94mNOTICE[0m] - Slice axis automatically changed from 1 to 3 when changing data format from NCHW to NHWC.
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[94mNOTICE[0m] - Slice axis automatically changed from 1 to 3 when changing data format from NCHW to NHWC.
+[[94mNOTICE[0m] - Slice axis automatically changed from 1 to 3 when changing data format from NCHW to NHWC.
+[[94mNOTICE[0m] - Slice axis automatically changed from 1 to 3 when changing data format from NCHW to NHWC.
+[[94mNOTICE[0m] - Slice axis automatically changed from 1 to 3 when changing data format from NCHW to NHWC.
+[[94mNOTICE[0m] - Slice axis automatically changed from 1 to 3 when changing data format from NCHW to NHWC.
+[[94mNOTICE[0m] - Slice axis automatically changed from 3 to 1 when changing data format from NHWC to NCHW.
+[[[ 4, 5, 6],
+  [ 7, 8, 9]]]
+[[[ 4, 5, 6],
+  [ 7, 8, 9]]]
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[31mERROR[0m] - Assertion failed: op_.getInput(0)->dtype() == op_.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/SqueezeImpl.cpp:31
+[[31mERROR[0m] - Assertion failed: nbDimsInput0 > 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Concat.cpp:71
+Tensor([ 2, 3])
+Tensor([ 4, 5, 6])
+Tensor([  7,  8,  9, 10])
+Tensor([ 11, 12, 13, 14, 15])
+Tensor([ 16, 17, 18, 19, 20, 21])
+res: Tensor([  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21])
+res: Tensor([[[[ 20, 47],
+          [ 21, 48],
+          [ 22, 49]],
+
+         [[ 23, 50],
+          [ 24, 51],
+          [ 25, 52]],
+
+         [[ 26, 53],
+          [ 27, 54],
+          [ 28, 55]]],
+
+        [[[ 29, 56],
+          [ 30, 57],
+          [ 31, 58]],
+
+         [[ 32, 59],
+          [ 33, 60],
+          [ 34, 61]],
+
+         [[ 35, 62],
+          [ 36, 63],
+          [ 37, 64]]],
+
+        [[[ 38, 65],
+          [ 39, 66],
+          [ 40, 67]],
+
+         [[ 41, 68],
+          [ 42, 69],
+          [ 43, 70]],
+
+         [[ 44, 71],
+          [ 45, 72],
+          [ 46, 73]]]])
+[[[[ 20, 47],
+   [ 21, 48],
+   [ 22, 49],
+   [ 29, 56],
+   [ 30, 57],
+   [ 31, 58],
+   [ 38, 65],
+   [ 39, 66],
+   [ 40, 67]],
+
+  [[ 23, 50],
+   [ 24, 51],
+   [ 25, 52],
+   [ 32, 59],
+   [ 33, 60],
+   [ 34, 61],
+   [ 41, 68],
+   [ 42, 69],
+   [ 43, 70]],
+
+  [[ 26, 53],
+   [ 27, 54],
+   [ 28, 55],
+   [ 35, 62],
+   [ 36, 63],
+   [ 37, 64],
+   [ 44, 71],
+   [ 45, 72],
+   [ 46, 73]]]]
+[[94mNOTICE[0m] - Concat axis automatically changed from 1 to 3 when changing data format from NCHW to
+[[94mNOTICE[0m]   NHWC.
+[[[[ 20, 47, 20, 47, 10],
+   [ 21, 48, 21, 48, 11]],
+
+  [[ 23, 50, 23, 50, 12],
+   [ 24, 51, 24, 51, 13]],
+
+  [[ 26, 53, 26, 53, 14],
+   [ 27, 54, 27, 54, 15]]]]
+[[34mINFO[0m] - Running constant folding on graph 
+[[34mINFO[0m] - Considering Producers as constants.
+[[34mINFO[0m] - Folding node folded (of type Unsqueeze)
+[[31mERROR[0m] - Assertion failed: op_.getInput(0)->dtype() == op_.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/UnsqueezeImpl.cpp:30
+[[31mERROR[0m] - Assertion failed: op_.getInput(0)->dtype() == op_.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/UnsqueezeImpl.cpp:30
+[[34mINFO[0m] - Running constant folding on graph 
+[[34mINFO[0m] - Considering Producers as constants.
+[[34mINFO[0m] - Folding node folded (of type Gather)
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/GatherImpl.cpp:33
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/GatherImpl.cpp:33
+[[34mINFO[0m] - Running constant folding on graph 
+[[34mINFO[0m] - Considering Producers as constants.
+[[34mINFO[0m] - Folding node folded (of type Transpose)
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/TransposeImpl.cpp:26
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/TransposeImpl.cpp:26
+[[33mWARNING[0m] - GenericOperator: cannot infer output types, no InferTypeFunc function provided.
+[[31mERROR[0m] - Unable to forward data type for node  (of type g_conv1)
+[[33mWARNING[0m] - Unable to forward data type (circular dependency and/or wrong dimensions and/or data
+[[33mWARNING[0m]   dependent dimension?). Unable to compute output data type for nodes [" (g_conv1)"].
+[[33mWARNING[0m] - GenericOperator: cannot infer output types, no InferTypeFunc function provided.
+[[31mERROR[0m] - Unable to forward data type for node  (of type ElemWise)
+[[33mWARNING[0m] - Unable to forward data type (circular dependency and/or wrong dimensions and/or data
+[[33mWARNING[0m]   dependent dimension?). Unable to compute output data type for nodes [" (ElemWise)"].
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - output, : [[[ 2, 1, 3],
+[[34mINFO[0m]     [ 2, 1, 3]],
+[[34mINFO[0m]   
+[[34mINFO[0m]    [[ 2, 1, 3],
+[[34mINFO[0m]     [ 2, 1, 3]]]
+[[34mINFO[0m] - expected, : [[[ 2, 1, 3],
+[[34mINFO[0m]     [ 2, 1, 3]],
+[[34mINFO[0m]   
+[[34mINFO[0m]    [[ 2, 1, 3],
+[[34mINFO[0m]     [ 2, 1, 3]]]
+[[34mINFO[0m] - Cannot set DataFormat NCW for Tensor of dimensions [0, 64, 56, 56], ignoring.
+[[31mERROR[0m] - Assertion failed: op_.getInput(0)->dtype() == op_.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/UnsqueezeImpl.cpp:30
+[[31mERROR[0m] - Assertion failed: (op.forwardStep() < op.maxElements()) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/StackImpl.cpp:63
+[[31mERROR[0m] - Assertion failed: getInput(1)->dtype() == DataType::Int64 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Tile.cpp:52
+[[31mERROR[0m] - Assertion failed: getInput(1)->nbDims() == 1 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Tile.cpp:47
+[[31mERROR[0m] - Assertion failed: getInput(1)->size() == getInput(0)->nbDims() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Tile.cpp:55
+[[33mWARNING[0m] - GenericOperator: cannot infer output types, no InferTypeFunc function provided.
+[[31mERROR[0m] - Unable to forward data type for node g_relu (of type ReLU)
+[[33mWARNING[0m] - Unable to forward data type (circular dependency and/or wrong dimensions and/or data
+[[33mWARNING[0m]   dependent dimension?). Unable to compute output data type for nodes [" (g_matmul1)",
+[[33mWARNING[0m]   "g_relu (ReLU)"].
+Found: {"conv5_conv"}
+Found: {"conv3_conv"}
+Found: {"conv1", "conv2_conv", "conv2_pad", "conv3_conv", "conv3_pad", "relu1", "relu2"}
+Found: {"conv4_conv"}
+Found: {"conv2_conv", "conv3_conv", "conv3_pad", "relu2"}
+[[31mERROR[0m] - Assertion failed: !anchor.empty() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/graph/Matching.cpp:1249
+[[31mERROR[0m] - Assertion failed: newCtx.anchors.find(type + anchor) != newCtx.anchors.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/graph/Matching.cpp:1252
+[[31mERROR[0m] - Assertion failed: !(ctx.firstSequence && ctx.firstNode) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/graph/Matching.cpp:428
+[[31mERROR[0m] - Assertion failed: !(ctx.firstSequence && ctx.firstNode) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/graph/Matching.cpp:428
+Found: {"conv5_conv"}
+Found: {"conv2_conv", "conv3_conv", "conv3_pad", "conv4_conv", "conv4_pad", "relu2", "relu3"}
+Found: {"conv1", "conv2_conv", "conv2_pad", "conv3_conv", "conv3_pad", "conv4_conv", "conv4_pad", "relu1", "relu2", "relu3"}
+Found: {"conv4_conv"}
+Found: {"conv3_conv", "conv4_conv", "conv4_pad", "relu3"}
+Found: {"relu3"}
+Found: {"relu2"}
+Found: {"relu1"}
+Found: {"conv2_conv"}
+Found: {"conv3_conv"}
+Found: {"conv1"}
+Found: {"conv1"}
+Found: {"conv2_conv"}
+Found: {"conv3_conv"}
+Found: {"relu3"}
+Found: {"relu2"}
+Found: {"relu1"}
+Found: {"conv2_pad", "relu2"}
+Found: {"conv3_pad", "relu3"}
+Found: {"relu3"}
+Found: {"relu2"}
+Found: {"conv2_conv", "conv2_pad", "conv3_conv", "conv3_pad", "relu1", "relu2"}
+Found: {"conv3_conv", "conv3_pad", "relu2"}
+Found: {"conv2_conv", "conv2_pad", "conv3_conv", "conv3_pad", "relu1", "relu2"}
+Found: {"conv2_conv"}
+Found: {"conv1"}
+Found: {"relu5"}
+Found: {"relu3"}
+Found: {"add", "conv4_conv", "conv4_pad"}
+Found: {"add2", "relu5"}
+Found: {"relu5"}
+Found: {"conv5_conv"}
+Found: {"conv5_conv"}
+Found: {"conv1", "conv2_conv", "conv2_pad", "conv3_conv", "conv3_pad", "conv4_conv", "conv4_pad", "relu1", "relu2", "relu3"}
+Found: {"conv4_conv"}
+Found: {"conv5_conv"}
+Found: {"conv3_conv", "conv4_conv", "conv4_pad", "relu3"}
+Found: {"conv2_conv", "conv3_conv", "conv3_pad", "conv4_conv", "conv4_pad", "relu2", "relu3"}
+Found: {"conv1", "conv2_conv", "conv2_pad", "conv3_conv", "conv3_pad", "conv4_conv", "conv4_pad", "relu1", "relu2", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv5_b", "conv5_conv", "conv5_pad", "conv5_w", "relu5"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv5_b", "conv5_conv", "conv5_pad", "conv5_w", "relu5"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv5_b", "conv5_conv", "conv5_pad", "conv5_w", "relu5"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv5_b", "conv5_conv", "conv5_pad", "conv5_w", "relu5"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv2_b", "conv2_conv", "conv2_pad", "conv2_w", "relu2"}
+Found: {"conv3_b", "conv3_conv", "conv3_pad", "conv3_w", "relu3"}
+Found: {"conv4_conv", "conv4_pad"}
+Found: {"conv1", "relu1"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv5_conv", "conv5_pad", "relu5"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"conv4_conv", "conv4_pad"}
+Found: {"conv5_conv", "conv5_pad"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv1", "relu1"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"add", "conv4_conv", "conv4_pad"}
+Found: {"conv5_conv", "conv5_pad"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"conv1", "relu1"}
+Found: {"add2", "conv5_conv", "conv5_pad", "relu5"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"add", "conv4_conv", "conv4_pad"}
+Found: {"conv1", "relu1"}
+Found: {"add", "conv3_conv", "conv3_pad", "conv4_conv", "relu3"}
+Found: {"add2", "conv5_conv", "conv5_pad", "relu5"}
+Found: {"conv1", "relu1"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"add", "conv4_conv", "conv4_pad", "relu3"}
+Found: {"conv5_conv", "conv5_pad"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"conv4_conv", "conv4_pad"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv1", "relu1"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv2_conv", "conv2_pad", "relu2"}
+Found: {"conv4_conv", "conv4_pad"}
+Found: {"conv1", "relu1"}
+Found: {"conv5_conv", "conv5_pad", "relu5"}
+Found: {"add2", "relu5"}
+Found: {"add", "conv4_conv"}
+Found: {"add2", "relu5"}
+Found: {"add", "conv4_conv"}
+Found: {"add2", "conv5_conv", "relu5"}
+Found: {"add", "conv4_conv", "relu3"}
+Found: {"add2", "conv5_conv", "relu5"}
+Found: {"add2", "conv5_conv", "relu5"}
+Found: {"add", "conv4_conv", "conv4_pad", "relu3"}
+Found: {"add", "conv4_conv", "conv4_pad", "relu3"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv3_conv", "conv3_pad", "relu3"}
+Found: {"conv2_pad", "relu1"}
+Found: {"add", "conv5_pad"}
+Found: {"conv4"}
+Found: {"conv4", "fc3", "relu3"}
+Found: {"conv2", "relu2"}
+Found: {"conv4", "fc3", "relu3"}
+Found: {"conv4", "fc3", "relu3"}
+Found: {"conv4"}
+Found: {"bn1", "bn3", "conv1", "conv2", "conv3", "dataProvider", "fc1", "relu2"}
+Found: {"bn1", "bn3", "conv1", "conv2", "conv3", "dataProvider", "fc1", "relu2"}
+Found: {"conv4", "conv4_w"}
+Found: {"conv1", "conv1_w", "dataProvider"}
+Found: {"split1.2.1"}
+Found: {"split1", "split1.1", "split1.1.1"}
+Found: {"split1.2", "split1.2.1"}
+Found: {"split1.1", "split1.1.1"}
+Found: {"split1.1.2"}
+Found: {"split1.1.1"}
+Found: {"split1.2.2"}
+Found: {"split1.1.1"}
+Found: {"split1.2", "split1.2.1", "split1.2.2"}
+Found: {"split1.1.2"}
+Found: {"split1.1", "split1.1.1", "split1.1.2"}
+Found: {"split1.2.2"}
+Found: {"split1", "split1.1", "split1.2", "split1.2.1", "split1.2.2"}
+Found: {"split1.2.1"}
+Found: {"mul2", "sub"}
+Found: {"mul1", "sub"}
+Found: {"mul1", "mul2", "mul3", "sub"}
+Found: 6 - duration: 0ms
+Found: 1 - duration: 0ms
+Found: 1 - duration: 0ms
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node b (of type Leaky) to
+[[33mWARNING[0m]   connect to all previous output nodes (2)
+[[33mWARNING[0m] - Sequential(): not enough free data inputs (1) for input node  (of type Stack) to connect
+[[33mWARNING[0m]   to all previous output nodes (2)
+File saved in ./graphExample.md
+[[94mNOTICE[0m] - Unable to adapt node dataProvider (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv1_w (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv1_b (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv2_w (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv2_b (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv3_w (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv3_b (of type Producer) to backend 
+forward: Conv2D
+forward: ReLU
+forward: Conv2D
+forward: ReLU
+forward: Conv2D
+gen acyclic graph of 443 nodes...
+nbUnicity = 0/10
+forward: Conv2D
+forward: ReLU
+forward: Conv2D
+forward: ReLU
+forward: Conv2D
+--------------------------------------------------------------------------------
+Layer (type)                Output Shape  DType    Param #   MACs  FLOPs  Status
+================================================================================
+conv1 (Conv2D)            [1, 4, 12, 12]  float32      304  43200  86400  Known
+relu1 (ReLU)              [1, 4, 12, 12]  float32        0      0      0  Known
+================================================================================
+Total params: 304 [Known]
+Params size (MB): 0.00
+Total MACs: 43200 [Known]
+Total FLOPs: 86400 [Known]
+Nodes: 2 known, 0 estimated, 0 unknown (of 2)
+Exact: yes
+--------------------------------------------------------------------------------
+~ estimated value, ? unknown value
+----------------------------------------------------------------------------------
+Layer (type)    Output Shape  DType    Param #  MACs  FLOPs  Status
+==================================================================================
+conv1 (Conv2D)             ?  float32      304     ?      ?  Unknown (MissingDims)
+==================================================================================
+Total params: 304 [Known]
+Params size (MB): 0.00
+Total MACs: 0 (lower bound) [Unknown]
+Total FLOPs: 0 (lower bound) [Unknown]
+Nodes: 0 known, 0 estimated, 1 unknown (of 1)
+Exact: no
+----------------------------------------------------------------------------------
+~ estimated value, ? unknown value
+[[33mWARNING[0m] - StaticAnalysis: Operator(s) not supported for operations profiling (counted as 0 ops):
+[[33mWARNING[0m]   Custom (1 node)
+[[31mERROR[0m] - Assertion failed: op.backwardStep() > 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/StackImpl.cpp:86
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/GatherNDImpl.cpp:31
+True random seed: 3769067461
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[31mERROR[0m] - Assertion failed: it == axes_rectified_idx.end() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:118
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[31mERROR[0m] - Assertion failed: axis >= static_cast<std::int8_t>(-output_nb_dims) && axis <
+[[31mERROR[0m]   static_cast<std::int8_t>(output_nb_dims) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Unsqueeze.cpp:101
+[[94mNOTICE[0m] - both MatMul inputs are Producers, assume data at input#0 and weights at input#1.
+[[94mNOTICE[0m] - both MatMul inputs are Producers, assume data at input#0 and weights at input#1.
+[[31mERROR[0m] - Assertion failed: op.getInput(selectVal + 1)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/SelectImpl.cpp:42
+[[31mERROR[0m] - Assertion failed: getInput(0)->nbDims() == 4 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(0)->nbDims() == 4 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(0)->nbDims() == 4 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(0)->nbDims() == 4 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(0)->nbDims() == 4 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(0)->nbDims() == 4 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims()[1] % (blockSize() * blockSize()) == 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/DepthToSpace.cpp:49
+[[94mNOTICE[0m] - Unable to adapt node dataProvider (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv1_w (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv1_b (of type Producer) to backend 
+forward: ConvReLU
+[[31mERROR[0m] - Assertion failed: nbElts <= capacity in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/cpu/data/TensorImpl.cpp:38
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/ScatterImpl.cpp:36
+[[31mERROR[0m] - Assertion failed: op.getInput(2)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/ScatterImpl.cpp:41
+[[31mERROR[0m] - Assertion failed: inputScalesPresent ^ inputSizesPresent in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Resize.cpp:76
+[[31mERROR[0m] - Assertion failed: inputScalesPresent ^ inputSizesPresent in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Resize.cpp:76
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/SliceImpl.cpp:53
+[[   "a",   "b",   "c"],
+ [ "def", "ghi", "klm"]]
+[[31mERROR[0m] - Assertion failed: max_output_boxes_per_classTensor.size() == 1 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/NonMaxSuppression.cpp:98
+[ 2, 3, 4]
+[]
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in int32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in int32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/UnfoldImpl.cpp:27
+[[33mWARNING[0m] - No Node named sharedWeight in the current GraphView .
+[[33mWARNING[0m] - No Node named sharedBias in the current GraphView .
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/FlattenImpl.cpp:32
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - filterLonguestDisjoint: conv1
+[[34mINFO[0m] - Replaced 1 (out of 1) matching sub-graph with meta operators
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_2' already used in graph ''
+[[94mNOTICE[0m] - Unable to adapt node n (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node n_1 (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node n_2 (of type Producer) to backend 
+[[34mINFO[0m] - Adapted node n_3 (of type ConvReLU) to backend dummy
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_3_' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_3_' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_3__1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_2' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_2' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_3' already used in graph ''
+Backends avalaile for ConvRelu is {"dummy"}
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_2' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_3' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_4' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_1' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_2' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_3' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_4' already used in graph ''
+[[34mINFO[0m] - Node::createUniqueName(): name 'n_5' already used in graph ''
+forward: ConvReLU
+[[31mERROR[0m] - dims_to_sqeeze = [-2, -4, -5, 3, 2, 6, -6, -9, -7, 7, 4, -6, 3, -6, 8, -4, -4, -7, -7, 1,
+[[31mERROR[0m]   -8, 0, -4, -4, 1, 8, 5, 8, -7, -6, -1, 3, -8, 3, -1, 7, 0, -5, -1, 0, -2, 4, 4, 1, -6, 0,
+[[31mERROR[0m]   -5, 0, 1, 5, -1, -3, 8, 6, 2, 0, -5, -3, 2, -2, 8, 3, 2, 5, 2, -3, -2, -8, -3, -6, -2, 0,
+[[31mERROR[0m]   8, -1, -4, 1, 6, 8, -7, -7, 6, 0, 1, -6, -3, -4, 2, 8, 3, -9, -3, 7, 5, -2, 1, -7, 3, -9,
+[[31mERROR[0m]   -3, 7]
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #4 in [5, 1, 4, 3, 2, 2]
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #3 in [1, 2, 3, 4]
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #1 in [2, 3, 4]
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-4,3], got 7.
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #0 in [4, 1, 2, 2, 4, 1]
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-1,0], got -6.
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #1 in [4, 3, 1, 2, 3, 3]
+[[31mERROR[0m] - Cannot squeeze dimension with shape greater than 1: axe #3 in [3, 5, 2, 2]
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-4,3], got 4.
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-3,2], got 4.
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-5,4], got -4.
+[[31mERROR[0m] - Squeeze : Axis index OutOfBounds error, expected value within size limits of input tensor
+[[31mERROR[0m]   : [-4,3], got -2.
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#2
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#2
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#2
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#2
+forward: Conv2D
+forward: ReLU
+forward: Conv2D
+forward: ReLU
+[[31mERROR[0m] - Assertion failed: it != C::registry().cend() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/include/aidge/utils/Registrar.hpp:116
+[  1, 10, 10,  4]
+[  1, 10, 10,  4]
+[  1, 10, 10,  4]
+[[94mNOTICE[0m] - Unable to adapt node dataProvider (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv1_w (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node conv1_b (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node sizes (of type Producer) to backend 
+[  1, 10, 10,  4]
+[[33mWARNING[0m] - Resize: unable to forwardDims() because output dims are data dependent on input#3
+[[33mWARNING[0m] - Resize: unable to forwardDims() because output dims are data dependent on input#3
+forward: Conv2D
+forward: Resize
+[[34mINFO[0m] - this is an info message
+[[94mNOTICE[0m] - this is a notice message
+[[33mWARNING[0m] - this is a warn message
+[[31mERROR[0m] - this is an error message
+[[95mFATAL[0m] - fatal
+[[34mINFO[0m] - Current console level is DEBUG
+[[31mERROR[0m] - Assertion failed: getInput(1)->nbDims() == 1 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Expand.cpp:46
+[[31mERROR[0m] - Assertion failed: getInput(1)->nbDims() == 1 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Expand.cpp:46
+[[31mERROR[0m] - Assertion failed: op.getInput(0)->dtype() == op.getOutput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/GatherElementsImpl.cpp:32
+nbTested = 0/100
+[[31mERROR[0m] - Assertion failed: ((getInput(1)->nbDims() == nbSpatialFeat + 2) &&
+[[31mERROR[0m]   (getInput(1)->dims()[nbSpatialFeat + 1] == nbSpatialFeat) && (getInput(1)->dims()[0] ==
+[[31mERROR[0m]   getInput(0)->dims()[0])) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GridSample.cpp:61
+[[31mERROR[0m] - Assertion failed: ((getInput(1)->nbDims() == nbSpatialFeat + 2) &&
+[[31mERROR[0m]   (getInput(1)->dims()[nbSpatialFeat + 1] == nbSpatialFeat) && (getInput(1)->dims()[0] ==
+[[31mERROR[0m]   getInput(0)->dims()[0])) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GridSample.cpp:61
+[[31mERROR[0m] - Assertion failed: ((getInput(1)->nbDims() == nbSpatialFeat + 2) &&
+[[31mERROR[0m]   (getInput(1)->dims()[nbSpatialFeat + 1] == nbSpatialFeat) && (getInput(1)->dims()[0] ==
+[[31mERROR[0m]   getInput(0)->dims()[0])) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GridSample.cpp:61
+[[31mERROR[0m] - Assertion failed: !getInput(0)->isEmpty() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Transpose.cpp:48
+[[31mERROR[0m] - Assertion failed: valueTensor.dtype() == output->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/backend/generic/operator/ConstantOfShapeImpl.cpp:46
+[[33mWARNING[0m] - No Node named relu1 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu2 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu1 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu2 in the current GraphView .
+[[33mWARNING[0m] - No Node named relu3 in the current GraphView .
+[[31mERROR[0m] - Assertion failed: totalSplitSize == dimToSplit in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Split.cpp:129
+[[31mERROR[0m] - Assertion failed: dimToSplit >= nbOutput in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Split.cpp:98
+===============================================================================
+All tests passed (19744 assertions in 211 test cases)
+

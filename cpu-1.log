@@ -1,0 +1,19 @@
+.................................................xx..................... [ 15%]
+....................................xsss................................ [ 30%]
+.........................x.s...............xxxx..s...................... [ 45%]
+....s..................................................................s [ 60%]
+s........s....................................sss....................... [ 75%]
+..............xx.................................s...................... [ 90%]
+..................x...........................                           [100%]
+454 passed, 13 skipped, 11 xfailed in 122.85s (0:02:02)
+OR[0m] - Undefined mandatory input#0 for node [[1m[3mTopK_0[0m - ([1m[3mTopK[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveIdentity
+[[94mNOTICE[0m] - RemoveIdentity applied in 0.000016 seconds
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mTopK_0[0m - ([1m[3mTopK[0m)]
+[[94mNOTICE[0m] - Applying recipe: FuseDuplicateProducers
+[[94mNOTICE[0m] - FuseDuplicateProducers applied in 0.000012 seconds
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mTopK_0[0m - ([1m[3mTopK[0m)]
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mTopK_0[0m - ([1m[3mTopK[0m)]
+[[31mERROR[0m] - Assertion failed: positiveAxis >= 0 && positiveAxis <
+[[31mERROR[0m]   static_cast<std::int32_t>(dims.size()) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/SDLayerNormImpl_kernels.hpp:119
+[[31mERROR[0m] - Assertion failed: scale > 0.0F in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/SDLayerNormImpl_kernels.hpp:127

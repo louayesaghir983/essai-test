@@ -1,0 +1,42 @@
+....x.....................xxxx..............xxx........x.                [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-20/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-20/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+test_operators.py::test_ok[MaxPool_shape.[1]C.8]
+test_operators.py::test_ok[MaxPool_attributes.kernel.square.[3,3]]
+test_operators.py::test_ok[MaxPool_attributes.stride.uniform.[4,4]]
+test_operators.py::test_ok[MaxPool_attributes.stride.non_uniform.[3,2]]
+test_operators.py::test_ok[Round_modes.half_up]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:60: RuntimeWarning: divide by zero encountered in divide
+    f"rtol = {np.sum(np.abs(np.subtract(actual, expected)/expected))/equality.size}, "
+
+test_operators.py::test_ok[MaxPool_shape.[1]C.8]
+test_operators.py::test_ok[MaxPool_attributes.kernel.square.[3,3]]
+test_operators.py::test_ok[MaxPool_attributes.stride.uniform.[4,4]]
+test_operators.py::test_ok[MaxPool_attributes.stride.non_uniform.[3,2]]
+test_operators.py::test_ok[Round_modes.half_up]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:73: RuntimeWarning: divide by zero encountered in scalar divide
+    f"\t| rdiff={np.abs((actual_val - expected_val)/expected_val):.5E}"
+
+test_operators.py::test_ok[MaxPool_attributes.kernel.square.[3,3]]
+test_operators.py::test_ok[Round_modes.half_up]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:60: RuntimeWarning: invalid value encountered in divide
+    f"rtol = {np.sum(np.abs(np.subtract(actual, expected)/expected))/equality.size}, "
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+48 passed, 3 deselected, 9 xfailed, 14 warnings in 544.53s (0:09:04)
+ - ([1m[3mFC[0m)]
+[[94mNOTICE[0m] - Applying recipe: FuseDuplicateProducers
+[[94mNOTICE[0m] - FuseDuplicateProducers applied in 0.000842 seconds
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mFC_0[0m - ([1m[3mFC[0m)]
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mFC_0[0m - ([1m[3mFC[0m)]
+[[31mERROR[0m] - Assertion failed: requiredSize.type == Elts_t::Data || requiredSize.type == Elts_t::Undef
+[[31mERROR[0m]   in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/scheduler/SequentialScheduler.cpp:185
+[[31mERROR[0m] - Assertion failed: nbAxes == startsSize && nbAxes == endsSize && nbAxes == stepsSize in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Slice.cpp:241

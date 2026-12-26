@@ -1,0 +1,14 @@
+........................................                                 [100%]
+graine : crc32(nom) + 0
+40 passed in 73.71s (0:01:13)
+[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unfold2d (of type Unfold2D) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: unfold2d_2_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Unpack_dtype.dual_int4_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node input_b (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node input_a (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Where_dtype.boolean_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

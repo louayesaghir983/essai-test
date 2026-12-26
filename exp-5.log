@@ -1,0 +1,53 @@
+......................................                                   [100%]
+graine : crc32(nom) + 0
+38 passed in 196.53s (0:03:16)
+e export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Sum_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: SumLarger_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_dtype.int32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_dtype.int8_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_dtype.int4_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_batch_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_batch_dtype.int32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_batch_dtype.int8_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: MaxPooling2D_batch_dtype.int4_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[33mWARNING[0m] - Transpose: specified output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: MulDoubleBroadcast_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[33mWARNING[0m] - Transpose: specified output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: PowDoubleBroadcast_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[33mWARNING[0m] - Transpose: specified output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: Pow_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: ReduceMeanSeveralAxes_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: ReduceSum2Axes_minimal_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: round_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node select (of type Select) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: select_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: SVMRegressor_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unfold2d (of type Unfold2D) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: unfold2d_1_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

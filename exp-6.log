@@ -1,0 +1,23 @@
+..................................                                       [100%]
+graine : crc32(nom) + 0
+34 passed in 79.04s (0:01:19)
+fied output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: Sub_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: Tanh_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node repeat (of type Producer) to backend 
+[[94mNOTICE[0m] - Unable to adapt node tile (of type Tile) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Tile_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node tile (of type Tile) to backend 
+[[94mNOTICE[0m] - Unable to adapt node repeat (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Tile_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[94mNOTICE[0m] - Generated memory management info at: Transpose_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unfold2d (of type Unfold2D) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: unfold2d_6_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

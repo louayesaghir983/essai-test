@@ -1,0 +1,13 @@
+................ [ 61%]
+..........                                                          [100%]
+=============================== warnings summary ===============================
+test_ptq.py:212
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/quant-0/quantization/test_ptq.py:212: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.integration
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+26 passed, 1 warning, 61 subtests passed in 57.61s
+[[31mERROR[0m] - Assertion failed: rangeMin < rangeMax in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_quantization/src/PTQ/Clipping.cpp:136
+[[31mERROR[0m] - Assertion failed: rangeMin < rangeMax in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_quantization/src/PTQ/Clipping.cpp:136
+[[31mERROR[0m] - Assertion failed: std::isfinite(rangeMin) && std::isfinite(rangeMax) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_quantization/src/PTQ/Clipping.cpp:132
+[[31mERROR[0m] - Assertion failed: std::isfinite(rangeMin) && std::isfinite(rangeMax) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_quantization/src/PTQ/Clipping.cpp:132

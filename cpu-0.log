@@ -1,0 +1,31 @@
+...................................................xxxxxxx.............. [ 14%]
+........................................................................ [ 29%]
+.........ss.....................................................xxxx.... [ 44%]
+..........................s............................................. [ 59%]
+........s..................................sss.......................... [ 74%]
+.xx.x................................................................... [ 89%]
+.........s....s.........sx............ss...........                      [100%]
+=============================== warnings summary ===============================
+test_mem_mapping.py::test_memory_mapping::test_multiple_mems_equal_priorities
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_core/mem_info.py:159: UserWarning: Attempting to set identical low and high ylims makes transformation singular; automatically expanding.
+    plt.ylim(0, peak_usage_mem + 0.5 * peak_usage_mem)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+456 passed, 12 skipped, 15 xfailed, 1 warning in 123.48s (0:02:03)
+1mERROR[0m] - Missing mandatory input#2 for node [[1m[3m[0m - ([1m[3mLayerNorm[0m)]
+[[31mERROR[0m] - Missing mandatory input#2 for node [[1m[3m[0m - ([1m[3mLayerNorm[0m)]
+[[31mERROR[0m] - Assertion failed: epsilon > 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MetaOperatorDefs/LayerNorm.cpp:76
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3m[0m - ([1m[3mLayerNorm[0m)]
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mLayerNorm_0[0m - ([1m[3mLayerNorm[0m)]
+[[31mERROR[0m] - Assertion failed: getInput(1)->dtype() == getInput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/MatMul.cpp:39
+[[31mERROR[0m] - Assertion failed: getInput(0)->dtype() == DataType::Boolean in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Not.cpp:54
+[[33mWARNING[0m] - Pad_Op: data format may not be properly enforced.
+[[31mERROR[0m] - Assertion failed: rawAxis >= -nbDims && rawAxis < nbDims in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Pad.cpp:149
+[[31mERROR[0m] - Assertion failed: getInput(2)->dtype() == getInput(0)->dtype() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Pad.cpp:82
+[[31mERROR[0m] - Assertion failed: resizeParam->dtype() == DataType::UInt64 || resizeParam->dtype() ==
+[[31mERROR[0m]   DataType::Int64 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Resize.cpp:188
+[[31mERROR[0m] - Assertion failed: scale > 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Resize.cpp:173
+[[31mERROR[0m] - Assertion failed: axis >= 0 && axis < getInput(0)->nbDims() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Slice.cpp:259
+[[31mERROR[0m] - Assertion failed: k() > 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/TopK.cpp:82
+[[31mERROR[0m] - Assertion failed: positiveAxis >= 0 && positiveAxis <
+[[31mERROR[0m]   static_cast<std::int32_t>(dims.size()) in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/SDLayerNormImpl_kernels.hpp:119

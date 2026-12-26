@@ -1,0 +1,10 @@
+........................................                                 [100%]
+graine : crc32(nom) + 0
+40 passed in 156.54s (0:02:36)
+at: Sub_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: Tanh_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unfold2d (of type Unfold2D) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: unfold2d_3_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

@@ -1,0 +1,1049 @@
+Randomness seeded to: 2495206289
+[[34mINFO[0m] - Performing 1 bit flips on tensor, length is 4
+[[94mNOTICE[0m] - 	 Flipping bit 13 of weight 1.	From 2 to 2.0019531
+[[34mINFO[0m] - Performing 1 bit flips on tensor, length is 4
+[[94mNOTICE[0m] - 	 Flipping bit 34 of weight 0.	From 1 to 1.0000038146972656
+[[34mINFO[0m] - Performing 2 bit flips on tensor, length is 4
+[[94mNOTICE[0m] - 	 Flipping bit 3 of weight 0.	From 1 to 1.000001
+[[94mNOTICE[0m] - 	 Flipping bit 14 of weight 0.	From 1.000001 to 1.0019541
+......forward.......
+.......result.......
+[[[ 1, 0, 1, 0],
+  [ 0, 1, 0, 1],
+  [ 1, 0, 0, 1]]]
+.......truth........
+[[[ 1, 0, 1, 0],
+  [ 0, 1, 0, 1],
+  [ 1, 0, 0, 1]]]
+[ 9]
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:266
+[[34mINFO[0m] - Running constant folding on graph 
+[[34mINFO[0m] - Considering Producers as constants.
+[[34mINFO[0m] - Folding node fc_pre_reshape (of type Reshape)
+[[34mINFO[0m] - Folding node fc_transpose (of type Transpose)
+[[34mINFO[0m] - Folding node fc_post_reshape (of type Reshape)
+[ 4.00000]
+[[94mNOTICE[0m] - Print gradient, before backward 
+[ 0.00000]
+[[94mNOTICE[0m] - Print gradient, after backward 
+[ 0.00000]
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[33mWARNING[0m] - Remaining consumers: [" (Pop#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node  (Pop#0) input #0. [38;2;000;128;000mThe input is not connected in the current
+[[34mINFO[0m]   GraphView but has a valid tensor assigned.[0m
+[[34mINFO[0m]     ↳ Available data is 6:1, but 6:3 was already consumed and 2:1 more is required.
+[ 2.71000, 2.71000]
+[[33mWARNING[0m] - Printing gradient
+[ 0.00000, 0.00000]
+[[33mWARNING[0m] - Starting Backward
+[ 0.00000, 0.00000]
+[[33mWARNING[0m] - final print
+[[ 0.00000, 0.00000],
+ [ 0.00000, 0.00000],
+ [ 0.00000, 0.00000]]
+[[33mWARNING[0m] - [CPU/Operator] Testing a simple FC1+LIF network
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[34mINFO[0m] - FC_Op: No bias is set, using input#0 dtype to forwardDType.
+[[34mINFO[0m] - FC_Op: No bias is set, using input#0 dtype to forwardDType.
+[[33mWARNING[0m] - Remaining consumers: ["_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node _input (Identity#0) input #0. [38;2;000;128;000mThe input is an upper node input
+[[34mINFO[0m]   and is connected to a Node.[0m
+[[34mINFO[0m]     ↳ Available data is 4:1, but 4:1 was already consumed and 4:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[33mWARNING[0m] - No Node named leaky in the current GraphView .
+[[94mNOTICE[0m] - Printing gradients before backward pass
+[[[ 1.00000, 1.00000, 1.00000, 1.00000]],
+
+ [[ 1.00000, 1.00000, 1.00000, 1.00000]]]
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[[[ 120, 222],
+   [ 124, 226],
+   [ 128, 230]],
+
+  [[ 126, 228],
+   [ 130, 232],
+   [ 134, 236]],
+
+  [[ 132, 234],
+   [ 136, 238],
+   [ 140, 242]]],
+
+ [[[ 126, 228],
+   [ 130, 232],
+   [ 134, 236]],
+
+  [[ 132, 234],
+   [ 136, 238],
+   [ 140, 242]],
+
+  [[ 138, 240],
+   [ 142, 244],
+   [ 146, 248]]],
+
+ [[[ 132, 234],
+   [ 136, 238],
+   [ 140, 242]],
+
+  [[ 138, 240],
+   [ 142, 244],
+   [ 146, 248]],
+
+  [[ 144, 246],
+   [ 148, 250],
+   [ 152, 254]]]]
+[[[[ 120, 222],
+   [ 124, 226],
+   [ 128, 230]],
+
+  [[ 126, 228],
+   [ 130, 232],
+   [ 134, 236]],
+
+  [[ 132, 234],
+   [ 136, 238],
+   [ 140, 242]]],
+
+ [[[ 126, 228],
+   [ 130, 232],
+   [ 134, 236]],
+
+  [[ 132, 234],
+   [ 136, 238],
+   [ 140, 242]],
+
+  [[ 138, 240],
+   [ 142, 244],
+   [ 146, 248]]],
+
+ [[[ 132, 234],
+   [ 136, 238],
+   [ 140, 242]],
+
+  [[ 138, 240],
+   [ 142, 244],
+   [ 146, 248]],
+
+  [[ 144, 246],
+   [ 148, 250],
+   [ 152, 254]]]]
+[[[  25.00000,   3.00000]],
+
+ [[  70.00000,   3.00000]],
+
+ [[ 115.00000,   3.00000]]]
+[[[  6.00000]],
+
+ [[ 24.00000]],
+
+ [[ 42.00000]]]
+[[[  6.00000]],
+
+ [[ 24.00000]],
+
+ [[ 42.00000]]]
+[[  25.00000,   3.00000],
+ [  70.00000,   3.00000],
+ [ 115.00000,   3.00000]]
+[ 219.00000]
+[ 2.58709]
+[[[  5.00000,  1.00000],
+  [ 20.00000,  2.00000]],
+
+ [[ 30.00000,  1.00000],
+  [ 40.00000,  2.00000]],
+
+ [[ 55.00000,  1.00000],
+  [ 60.00000,  2.00000]]]
+[[34mINFO[0m] - multiplications over time spent: 10
+[[34mINFO[0m] - total time: 80
+[[34mINFO[0m] - multiplications over time spent: 5.895424836601308
+[[34mINFO[0m] - total time: 153
+[[34mINFO[0m] - multiplications over time spent: 3.9411764705882355
+[[34mINFO[0m] - total time: 221
+[[34mINFO[0m] - multiplications over time spent: 3.8698630136986303
+[[34mINFO[0m] - total time: 292
+[[34mINFO[0m] - multiplications over time spent: 0.24725274725274726
+[[34mINFO[0m] - total time: 364
+[[34mINFO[0m] - multiplications over time spent: 1.9410480349344978
+[[34mINFO[0m] - total time: 458
+[[34mINFO[0m] - multiplications over time spent: 1.6846011131725418
+[[34mINFO[0m] - total time: 539
+[[34mINFO[0m] - multiplications over time spent: 1.4151857835218093
+[[34mINFO[0m] - total time: 619
+[[34mINFO[0m] - multiplications over time spent: 1.442577030812325
+[[34mINFO[0m] - total time: 714
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[34mINFO[0m]   	* input#1 float32
+[[33mWARNING[0m] - Remaining consumers: ["accumulate_add (Add#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node accumulate_add (Add#0) input #0. [38;2;000;128;000mThe input is connected to a
+[[34mINFO[0m]   Node.[0m
+[[34mINFO[0m]     ↳ Available data is 12:2, but 12:2 was already consumed and 6:1 more is required.
+[ 4]
+Stride conv
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Inputs : [null#65535, null#65535]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Forwarded
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Forwarded
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Forwarded
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Forwarded
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 int32
+[[34mINFO[0m] - Manually setting GraphView input dims with provided parameters:
+[[34mINFO[0m]   	* input#0 [2, 3, 5, 5]
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Slice_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[34mINFO[0m] - Unable to forward dimensions (circular dependency and/or wrong dimensions and/or data
+[[34mINFO[0m]   dependent dimension?). Unable to compute output dims for nodes ["myconv_0 (Conv2D)",
+[[34mINFO[0m]   "myconv_Slice_0 (Slice)", "myconv_Slice_1 (Slice)", "myconv_1 (Conv2D)", "myconv_2
+[[34mINFO[0m]   (Conv2D)", "myconv_Slice_2 (Slice)"].
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3msynaptic[0m - ([1m[3mSynaptic[0m)]
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3msynaptic[0m - ([1m[3mSynaptic[0m)]
+[[33mWARNING[0m] - Remaining consumers: ["synaptic_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node synaptic_input (Identity#0) input #0. [38;2;000;128;000mThe input is not
+[[34mINFO[0m]   connected in the current GraphView but has a valid tensor assigned.[0m
+[[34mINFO[0m]     ↳ Available data is 0:1, but 0:1 was already consumed and 0:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[34mINFO[0m] - Manually setting GraphView input dims with provided parameters:
+[[34mINFO[0m]   	* input#0 [1]
+[[33mWARNING[0m] - Remaining consumers: ["synaptic_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node synaptic_input (Identity#0) input #0. [38;2;000;128;000mThe input is not
+[[34mINFO[0m]   connected in the current GraphView but has a valid tensor assigned.[0m
+[[34mINFO[0m]     ↳ Available data is 1:1, but 1:1 was already consumed and 1:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Spikes : expected Tensor([ 0.00000]) got [ 0.00000]
+[[34mINFO[0m] - Membra : expected Tensor([ 0.25000]) got [ 0.25000]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Spikes : expected Tensor([ 0.00000]) got [ 0.00000]
+[[34mINFO[0m] - Membra : expected Tensor([ 0.25000]) got [ 0.25000]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Spikes : expected Tensor([ 0.00000]) got [ 0.00000]
+[[34mINFO[0m] - Membra : expected Tensor([ 0.68750]) got [ 0.68750]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Spikes : expected Tensor([ 1.00000]) got [ 1.00000]
+[[34mINFO[0m] - Membra : expected Tensor([ 1.62500]) got [ 1.62500]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Spikes : expected Tensor([ 0.00000]) got [ 0.00000]
+[[34mINFO[0m] - Membra : expected Tensor([ 0.95310]) got [ 0.95312]
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[34mINFO[0m] - Manually setting GraphView input dims with provided parameters:
+[[34mINFO[0m]   	* input#0 [1]
+[[33mWARNING[0m] - Remaining consumers: ["synaptic_rand_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node synaptic_rand_input (Identity#0) input #0. [38;2;000;128;000mThe input is not
+[[34mINFO[0m]   connected in the current GraphView but has a valid tensor assigned.[0m
+[[34mINFO[0m]     ↳ Available data is 1:1, but 1:1 was already consumed and 1:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[[[ 3.40294, 3.74021, 4.02050, 4.07055, 2.46286],
+   [ 4.61771, 6.70518, 6.50357, 6.29689, 3.53333],
+   [ 5.47480, 5.92094, 6.64606, 7.95090, 4.28722],
+   [ 4.01486, 6.06749, 7.52448, 7.37981, 5.28401],
+   [ 2.83065, 3.62033, 3.56223, 5.56104, 3.23336]],
+
+  [[ 3.30230, 4.92814, 4.34711, 3.96263, 2.97988],
+   [ 4.49693, 6.68929, 5.53603, 5.68874, 4.28756],
+   [ 4.20528, 6.82777, 6.70570, 7.12810, 4.40845],
+   [ 4.31169, 6.73352, 6.30962, 7.45827, 4.99164],
+   [ 2.18136, 4.28968, 4.20080, 4.89814, 2.87394]],
+
+  [[ 3.54788, 4.35852, 4.63881, 4.23360, 3.16992],
+   [ 5.25099, 7.54283, 6.69849, 5.64310, 4.56920],
+   [ 4.71914, 7.52830, 6.71451, 7.81114, 5.84658],
+   [ 4.97893, 7.39294, 6.89905, 8.14431, 5.62999],
+   [ 2.79735, 4.80967, 5.57630, 5.38828, 4.57079]],
+
+  [[ 3.03049, 5.04540, 4.21825, 4.87323, 2.35114],
+   [ 4.45167, 6.47721, 7.40923, 6.70446, 3.60700],
+   [ 3.77927, 6.82826, 7.41777, 7.57402, 5.13132],
+   [ 4.08747, 7.07994, 7.57207, 8.51897, 5.26987],
+   [ 2.34427, 4.60128, 4.86487, 6.01580, 3.97804]]],
+
+ [[[ 3.84701, 4.25973, 3.05269, 3.78044, 2.08771],
+   [ 6.00460, 6.05633, 4.45952, 4.54090, 4.03066],
+   [ 5.41579, 7.29544, 6.18680, 5.58813, 3.45964],
+   [ 6.04531, 7.70924, 5.52208, 5.02131, 4.09404],
+   [ 3.18092, 4.45423, 4.04294, 3.86577, 2.18777]],
+
+  [[ 4.02601, 4.27604, 3.81011, 4.03631, 2.57255],
+   [ 5.33471, 5.72589, 5.12080, 5.11733, 3.76837],
+   [ 5.62948, 5.92493, 6.24170, 6.44130, 3.44276],
+   [ 5.38415, 6.02680, 5.88986, 5.90263, 3.15044],
+   [ 3.31261, 4.44371, 3.47661, 4.15412, 1.48962]],
+
+  [[ 3.95879, 4.17325, 3.70114, 3.27447, 3.09714],
+   [ 5.78258, 6.57921, 4.99914, 6.20961, 4.98552],
+   [ 5.84685, 7.19971, 6.66387, 6.68013, 4.90963],
+   [ 5.24418, 7.06431, 6.58512, 6.02492, 4.48986],
+   [ 3.64295, 5.00678, 5.04760, 4.72896, 2.67991]],
+
+  [[ 3.48611, 4.12854, 4.07564, 3.51327, 2.44217],
+   [ 4.80530, 7.33211, 5.14774, 4.77281, 4.44612],
+   [ 5.11703, 7.55169, 7.14374, 6.43696, 4.10621],
+   [ 5.41270, 6.85949, 6.73504, 5.74601, 4.46150],
+   [ 3.16612, 4.38249, 5.23248, 4.21292, 2.86031]]]]
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[[[  true, false],
+   [ false, false]],
+
+  [[ false,  true],
+   [ false, false]]],
+
+ [[[ false,  true],
+   [ false, false]],
+
+  [[ false, false],
+   [ false, false]]]]
+seqSchedule = [n.op.Producer, n.op.b2_op1, n.op.b0_op1, n.op.b1_op1, n.op.b1_op2, n.op.b0_op2, n.op.b1_op3, n.op.b0_op3, n.op.b0_op4, n.op.b0_op5, n.op.op1, n.op.op2, n.op.op3]
+[[[[  true,  true],
+   [ false, false],
+   [ false,  true]],
+
+  [[  true, false],
+   [  true, false],
+   [ false,  true]],
+
+  [[ false, false],
+   [ false,  true],
+   [  true,  true]]]]
+[[34mINFO[0m] - Running constant folding on graph 
+[[34mINFO[0m] - Considering Producers as constants.
+[[34mINFO[0m] - Folding node matmul0 (of type MatMul)
+[[34mINFO[0m] - Folding node add0 (of type Add)
+[[34mINFO[0m] - Folding node matmul1 (of type MatMul)
+[[34mINFO[0m] - Folding node add1 (of type Add)
+[[34mINFO[0m] - number of elements over time spent: 255.9045643153527
+[[34mINFO[0m] - total time: 241 μs
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[34mINFO[0m] - Manually setting GraphView input dims with provided parameters:
+[[34mINFO[0m]   	* input#0 [2]
+[[33mWARNING[0m] - Remaining consumers: ["rsyn_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node rsyn_input (Identity#0) input #0. [38;2;000;128;000mThe input is not connected
+[[34mINFO[0m]   in the current GraphView but has a valid tensor assigned.[0m
+[[34mINFO[0m]     ↳ Available data is 2:1, but 2:1 was already consumed and 2:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mrsyn_lin_rand[0m - ([1m[3mRSynaptic[0m)]
+[[34mINFO[0m] - Manually setting GraphView input dims with provided parameters:
+[[34mINFO[0m]   	* input#0 [2]
+[[33mWARNING[0m] - Remaining consumers: ["rsyn_lin_rand_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node rsyn_lin_rand_input (Identity#0) input #0. [38;2;000;128;000mThe input is not
+[[34mINFO[0m]   connected in the current GraphView but has a valid tensor assigned.[0m
+[[34mINFO[0m]     ↳ Available data is 2:1, but 2:1 was already consumed and 2:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - number of multiplications over time spent: 4521.846560846561
+[[34mINFO[0m] - total time: 189 μs
+[[34mINFO[0m] - number of multiplications over time spent: 9016.072916666666
+[[34mINFO[0m] - total time: 384 μs
+[[34mINFO[0m] - number of multiplications over time spent: 9904.314445331205
+[[34mINFO[0m] - total time: 1253 μs
+[[34mINFO[0m] - number of elements over time spent: 5.514285714285714
+[[34mINFO[0m] - total time: 35 μs
+[[33mWARNING[0m] - Remaining consumers: ["sconv2dlstm_iH (PaddedConv2D#1)", "sconv2dlstm_input
+[[33mWARNING[0m]   (Identity#0)", "sconv2dlstm_fH (PaddedConv2D#5)", "sconv2dlstm_gH (PaddedConv2D#7)",
+[[33mWARNING[0m]   "sconv2dlstm_oH (PaddedConv2D#3)"].
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Remaining consumers: ["rsyn_input (Identity#0)"].
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Remaining consumers: ["rsyn_input (Identity#0)"].
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mrsyn_rand[0m - ([1m[3mRSynaptic[0m)]
+[[33mWARNING[0m] - Remaining consumers: ["rsyn_rand_input (Identity#0)"].
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Remaining consumers: ["_input (Identity#0)"].
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Remaining consumers: ["cusum_input (Identity#0)", "cusum_sub (Sub#0)"].
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mspkGRU[0m - ([1m[3mSpikGRU[0m)]
+[[33mWARNING[0m] - Remaining consumers: ["spkGRU_input (Identity#0)", "spkGRU_sub1 (Sub#0)"].
+[[[   0.50000,   3.00000],
+  [  20.50000,  23.00000]],
+
+ [[ 100.50000, 103.00000],
+  [ 120.50000, 123.00000]]]
+[[[ 0.68573],
+  [ 0.30357],
+  [ 0.50847]]]
+[[[  2.00000,  3.00000,  4.00000],
+  [  7.00000,  8.00000,  9.00000],
+  [ 12.00000, 13.00000, 14.00000],
+  [ 17.00000, 18.00000, 19.00000]]]
+[[[  1.50000,  3.50000,  5.00000],
+  [  6.50000,  8.50000, 10.00000],
+  [ 11.50000, 13.50000, 15.00000],
+  [ 16.50000, 18.50000, 20.00000]]]
+[[[  1.50000,  3.50000],
+  [  6.50000,  8.50000],
+  [ 11.50000, 13.50000],
+  [ 16.50000, 18.50000]]]
+[[[[   3.00000,   5.00000],
+   [  13.00000,  15.00000]],
+
+  [[  28.00000,  30.00000],
+   [  38.00000,  40.00000]]],
+
+ [[[ 103.00000, 105.00000],
+   [ 113.00000, 115.00000]],
+
+  [[ 128.00000, 130.00000],
+   [ 138.00000, 140.00000]]]]
+[[[[ 0.49926]]]]
+[[[[  7.00000,  8.00000,  9.00000],
+   [ 12.00000, 13.00000, 14.00000],
+   [ 17.00000, 18.00000, 19.00000]]]]
+[[[[  4.00000,  6.00000,  7.50000],
+   [ 14.00000, 16.00000, 17.50000],
+   [ 21.50000, 23.50000, 25.00000]]]]
+[[[[  4.00000,  6.00000],
+   [ 14.00000, 16.00000]]]]
+[[[[  4.00000,  6.00000,  7.50000],
+   [ 14.00000, 16.00000, 17.50000],
+   [ 21.50000, 23.50000, 25.00000]]]]
+[[[[  4.00000,  6.00000],
+   [ 14.00000, 16.00000]]]]
+[[[  0.21660,  0.61420],
+  [ -0.45540,  2.22910]],
+
+ [[  1.64170,  0.91290],
+  [  1.04290,  0.71870]]]
+[[[ -0.38480,  0.52770],
+  [  0.05240,  0.48590]],
+
+ [[  0.91290,  0.91290],
+  [  1.04290, -0.15000]]]
+[[[  2.00000,  4.00000,  5.00000],
+  [  7.00000,  9.00000, 10.00000]],
+
+ [[ 12.00000, 14.00000, 15.00000],
+  [ 17.00000, 19.00000, 20.00000]]]
+[[[  2.00000,  4.00000],
+  [  7.00000,  9.00000]],
+
+ [[ 12.00000, 14.00000],
+  [ 17.00000, 19.00000]]]
+[[[[  0.79950,  0.61420],
+   [  2.11840,  1.38590]],
+
+  [[ -0.45540,  2.22910],
+   [  2.23290,  1.28380]]],
+
+ [[[  1.64170,  0.91290],
+   [  1.76530,  0.86640]],
+
+  [[  2.96350,  1.41720],
+   [  0.08570,  0.67760]]]]
+[[[[ 0.71470, 0.52770],
+   [ 0.71470, 0.48740]],
+
+  [[ 2.23290, 0.48590],
+   [ 2.23290, 0.07000]]],
+
+ [[[ 1.76530, 1.20710],
+   [ 1.76530, 1.20710]],
+
+  [[ 1.04290, 0.67760],
+   [ 1.72170, 0.67760]]]]
+[[[[  7.00000,  9.00000, 10.00000],
+   [ 17.00000, 19.00000, 20.00000],
+   [ 22.00000, 24.00000, 25.00000]]]]
+[[[[  7.00000,  9.00000],
+   [ 17.00000, 19.00000]]]]
+[[[[  2.12693,  3.04859,  1.70141],
+   [ 20.00000, 30.00000, 40.00000]],
+
+  [[  0.31326,  0.12693,  0.04859],
+   [  0.47408,  0.51302,  0.55436]]],
+
+ [[[  0.82594,  0.97408,  1.13687],
+   [  5.00672,  8.00034, 13.00000]],
+
+  [[  1.31326, 50.00000,  1.42508],
+   [  0.01815,  0.59814,  6.00248]]]]
+[[[ 0.00000, 1.00000, 0.00000, 1.00000, 0.00000],
+  [ 0.00000, 1.00000, 0.00000, 1.00000, 0.00000]],
+
+ [[ 0.00000, 1.00000, 0.00000, 1.00000, 0.00000],
+  [ 0.00000, 1.00000, 0.00000, 1.00000, 0.00000]]]
+[[[[ 0.00000, 0.00000, 0.00000, 0.00000, 0.00000],
+   [ 0.00000, 1.00000, 0.00000, 1.00000, 0.00000],
+   [ 0.00000, 0.00000, 0.00000, 0.00000, 0.00000],
+   [ 0.00000, 1.00000, 0.00000, 1.00000, 0.00000],
+   [ 0.00000, 0.00000, 0.00000, 0.00000, 0.00000]]]]
+[[33mWARNING[0m] - Size operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the size in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[31mERROR[0m] - Assertion failed: factor != nullptr in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/GDNImpl_kernels.hpp:109
+[[[ 1, 2],
+  [ 3, 4]],
+
+ [[ 5, 6],
+  [ 7, 8]]]
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:753
+[[94mNOTICE[0m] - SLSTM has 19 inputs
+[[94mNOTICE[0m] - Step 0
+[[33mWARNING[0m] - Remaining consumers: ["slstm_iH (FC#1)", "slstm_input (Identity#0)", "slstm_fH (FC#3)",
+[[33mWARNING[0m]   "slstm_gH (FC#5)", "slstm_oH (FC#7)"].
+[[94mNOTICE[0m] - Step 1
+[[33mWARNING[0m] - Remaining consumers: ["slstm_iH (FC#1)", "slstm_input (Identity#0)", "slstm_fH (FC#3)",
+[[33mWARNING[0m]   "slstm_gH (FC#5)", "slstm_oH (FC#7)"].
+[[94mNOTICE[0m] - Step 2
+[[33mWARNING[0m] - Remaining consumers: ["slstm_iH (FC#1)", "slstm_input (Identity#0)", "slstm_fH (FC#3)",
+[[33mWARNING[0m]   "slstm_gH (FC#5)", "slstm_oH (FC#7)"].
+[[94mNOTICE[0m] - Step 3
+[[33mWARNING[0m] - Remaining consumers: ["slstm_iH (FC#1)", "slstm_input (Identity#0)", "slstm_fH (FC#3)",
+[[33mWARNING[0m]   "slstm_gH (FC#5)", "slstm_oH (FC#7)"].
+[[94mNOTICE[0m] - Step 4
+[[33mWARNING[0m] - Remaining consumers: ["slstm_iH (FC#1)", "slstm_input (Identity#0)", "slstm_fH (FC#3)",
+[[33mWARNING[0m]   "slstm_gH (FC#5)", "slstm_oH (FC#7)"].
+[[94mNOTICE[0m] - Step 5
+[[33mWARNING[0m] - Remaining consumers: ["slstm_iH (FC#1)", "slstm_input (Identity#0)", "slstm_fH (FC#3)",
+[[33mWARNING[0m]   "slstm_gH (FC#5)", "slstm_oH (FC#7)"].
+[[[  7,  4],
+  [  9, 28]],
+
+ [[ 25, 36],
+  [ 49, 64]]]
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:707
+[[33mWARNING[0m] - Size operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the size in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[[  7,  4,  1]],
+
+ [[ 27, 24, 21]]]
+[[31mERROR[0m] - Assertion failed: it != C::registry().cend() in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/include/_aidge_core/aidge/utils/Registrar.hpp:116
+Fill random values
+Schedule forward graph
+Tiling
+Schedule forward tiled graph
+[[  5,  6,  9],
+ [ 14, 16, 19]]
+[[  5,  6,  9],
+ [ 14, 16, 19]]
+[[  5,  6,  9],
+ [ 14, 16, 19]]
+[[  5,  6,  9],
+ [ 14, 16, 19]]
+[[[ 12.50000,  1.50000]],
+
+ [[ 35.00000,  1.50000]],
+
+ [[ 57.50000,  1.50000]]]
+[[[ 1.00000]],
+
+ [[ 4.00000]],
+
+ [[ 7.00000]]]
+[[[ 1.00000]],
+
+ [[ 4.00000]],
+
+ [[ 7.00000]]]
+[[ 12.50000,  1.50000],
+ [ 35.00000,  1.50000],
+ [ 57.50000,  1.50000]]
+[ 18.25000]
+[[[  5.00000,  1.00000],
+  [ 20.00000,  2.00000]],
+
+ [[ 30.00000,  1.00000],
+  [ 40.00000,  2.00000]],
+
+ [[ 55.00000,  1.00000],
+  [ 60.00000,  2.00000]]]
+[[[[ 1, 1, 1, 2],
+   [ 1, 1, 1, 2],
+   [ 1, 1, 1, 2],
+   [ 3, 3, 3, 4]]]]
+[[[[ 1, 1, 1, 2],
+   [ 1, 1, 1, 2],
+   [ 1, 1, 1, 2],
+   [ 3, 3, 3, 4]]]]
+[[[[ 0.41702, 0.41702],
+   [ 0.41702, 0.41702]]]]
+[[94mNOTICE[0m] - Expected result : dims = [1, 1, 10, 10]
+[[[[ 0.72032, 0.36022, 0.00011, 0.15122, 0.30233, 0.22454, 0.14676, 0.11955, 0.09234, 0.09234],
+   [ 0.45329, 0.31306, 0.17284, 0.26119, 0.34955, 0.34617, 0.34279, 0.29928, 0.25577, 0.25577],
+   [ 0.18626, 0.26591, 0.34556, 0.37116, 0.39677, 0.46779, 0.53882, 0.47901, 0.41919, 0.41919],
+   [ 0.43574, 0.35537, 0.27501, 0.45622, 0.63744, 0.46027, 0.28310, 0.41397, 0.54483, 0.54483],
+   [ 0.68522, 0.44484, 0.20445, 0.54128, 0.87812, 0.45275, 0.02739, 0.34893, 0.67047, 0.67047],
+   [ 0.55126, 0.46642, 0.38157, 0.44541, 0.50925, 0.31100, 0.11274, 0.42418, 0.73561, 0.73561],
+   [ 0.41730, 0.48800, 0.55869, 0.34954, 0.14039, 0.16924, 0.19810, 0.49942, 0.80074, 0.80074],
+   [ 0.69278, 0.56442, 0.43606, 0.42621, 0.41635, 0.47680, 0.53725, 0.69246, 0.84768, 0.84768],
+   [ 0.96826, 0.64084, 0.31342, 0.50287, 0.69232, 0.78436, 0.87639, 0.88550, 0.89461, 0.89461],
+   [ 0.96826, 0.64084, 0.31342, 0.50287, 0.69232, 0.78436, 0.87639, 0.88550, 0.89461, 0.89461]]]]
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Actual result: dims = [1, 1, 10, 10]
+[[[[ 0.72032, 0.36022, 0.00011, 0.15122, 0.30233, 0.22454, 0.14676, 0.11955, 0.09234, 0.09234],
+   [ 0.45329, 0.31306, 0.17284, 0.26119, 0.34955, 0.34617, 0.34279, 0.29928, 0.25577, 0.25577],
+   [ 0.18626, 0.26591, 0.34556, 0.37116, 0.39677, 0.46779, 0.53882, 0.47901, 0.41919, 0.41919],
+   [ 0.43574, 0.35537, 0.27501, 0.45622, 0.63744, 0.46027, 0.28310, 0.41397, 0.54483, 0.54483],
+   [ 0.68522, 0.44484, 0.20445, 0.54128, 0.87812, 0.45275, 0.02739, 0.34893, 0.67047, 0.67047],
+   [ 0.55126, 0.46642, 0.38157, 0.44541, 0.50925, 0.31100, 0.11274, 0.42418, 0.73561, 0.73561],
+   [ 0.41730, 0.48800, 0.55869, 0.34954, 0.14039, 0.16924, 0.19810, 0.49942, 0.80074, 0.80074],
+   [ 0.69278, 0.56442, 0.43606, 0.42621, 0.41635, 0.47680, 0.53725, 0.69246, 0.84768, 0.84768],
+   [ 0.96826, 0.64084, 0.31342, 0.50287, 0.69232, 0.78436, 0.87639, 0.88550, 0.89461, 0.89461],
+   [ 0.96826, 0.64084, 0.31342, 0.50287, 0.69232, 0.78436, 0.87639, 0.88550, 0.89461, 0.89461]]]]
+[[[[  0.47266,  0.76953,  1.24609,  1.87500,  2.28125,  2.91016,  3.38672,  3.68359],
+   [  1.66016,  1.95703,  2.43359,  3.06250,  3.46875,  4.09766,  4.57422,  4.87109],
+   [  3.56641,  3.86328,  4.33984,  4.96875,  5.37500,  6.00391,  6.48047,  6.77734],
+   [  6.08203,  6.37891,  6.85547,  7.48438,  7.89062,  8.51953,  8.99609,  9.29297],
+   [  7.70703,  8.00391,  8.48047,  9.10938,  9.51562, 10.14453, 10.62109, 10.91797],
+   [ 10.22266, 10.51953, 10.99609, 11.62500, 12.03125, 12.66016, 13.13672, 13.43359],
+   [ 12.12891, 12.42578, 12.90234, 13.53125, 13.93750, 14.56641, 15.04297, 15.33984],
+   [ 13.31641, 13.61328, 14.08984, 14.71875, 15.12500, 15.75391, 16.23047, 16.52734]]]]
+[[[[  0.47266,  0.76953,  1.24609,  1.87500,  2.28125,  2.91016,  3.38672,  3.68359],
+   [  1.66016,  1.95703,  2.43359,  3.06250,  3.46875,  4.09766,  4.57422,  4.87109],
+   [  3.56641,  3.86328,  4.33984,  4.96875,  5.37500,  6.00391,  6.48047,  6.77734],
+   [  6.08203,  6.37891,  6.85547,  7.48438,  7.89062,  8.51953,  8.99609,  9.29297],
+   [  7.70703,  8.00391,  8.48047,  9.10938,  9.51562, 10.14453, 10.62109, 10.91797],
+   [ 10.22266, 10.51953, 10.99609, 11.62500, 12.03125, 12.66016, 13.13672, 13.43359],
+   [ 12.12891, 12.42578, 12.90234, 13.53125, 13.93750, 14.56641, 15.04297, 15.33984],
+   [ 13.31641, 13.61328, 14.08984, 14.71875, 15.12500, 15.75391, 16.23047, 16.52734]]]]
+[[[[  0.56597,  1.05903,  1.86574,  2.43982,  3.24653,  3.73958],
+   [  2.53819,  3.03125,  3.83796,  4.41204,  5.21875,  5.71181],
+   [  5.76505,  6.25810,  7.06481,  7.63889,  8.44560,  8.93866],
+   [  8.06135,  8.55441,  9.36112,  9.93519, 10.74191, 11.23496],
+   [ 11.28819, 11.78125, 12.58796, 13.16204, 13.96875, 14.46181],
+   [ 13.26042, 13.75347, 14.56019, 15.13426, 15.94097, 16.43403]]]]
+[[[[  0.56597,  1.05903,  1.86574,  2.43982,  3.24653,  3.73959],
+   [  2.53820,  3.03125,  3.83797,  4.41204,  5.21875,  5.71181],
+   [  5.76505,  6.25811,  7.06482,  7.63890,  8.44561,  8.93867],
+   [  8.06135,  8.55440,  9.36112,  9.93519, 10.74190, 11.23496],
+   [ 11.28820, 11.78125, 12.58797, 13.16204, 13.96875, 14.46181],
+   [ 13.26042, 13.75347, 14.56019, 15.13426, 15.94097, 16.43403]]]]
+[[[33mWARNING[0m[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m[]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m[] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[33mWARNING[0m[[33mWARNING[0m]   behavior as 'half_pixel'
+] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+]   behavior as 'half_pixel'
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[[33mWARNING[0m[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+]   behavior as 'half_pixel'
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m[33mWARNING[0m]   behavior as 'half_pixel'
+]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[33mWARNING[0m[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[33mWARNING[0m] - Aidge does not support float dimensions. This means 'half_pixel_symmetric' has the same
+[[33mWARNING[0m]   behavior as 'half_pixel'
+[[34mINFO[0m] - number of elements over time spent: 5.513513513513513
+[[34mINFO[0m] - total time: 37 μs
+[[31mERROR[0m] - Assertion failed: getInput(0)->dims().size() >= 3 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/GlobalAveragePooling.cpp:55
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 12µs
+[[34mINFO[0m] - Number of operations : 1629
+[[34mINFO[0m] - Operation / µs = 135.75
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 200µs
+[[34mINFO[0m] - Number of operations : 129604
+[[34mINFO[0m] - Operation / µs = 648.02
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 7µs
+[[34mINFO[0m] - Number of operations : 75
+[[34mINFO[0m] - Operation / µs = 10.714285714285714
+[[34mINFO[0m] - GlobalAveragePooling total execution time: 6µs
+[[34mINFO[0m] - Number of operations : 147
+[[34mINFO[0m] - Operation / µs = 24.5
+[[34mINFO[0m] - Graph matching complete.
+[[34mINFO[0m]   Found 1 matches for the query
+[[34mINFO[0m] - Removed [[1m[3m1/1[0m] ConstantOfShape Nodes
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[34mINFO[0m]   	* input#1 float32
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3mmemorize[0m - ([1m[3mMemorize[0m)]
+[[34mINFO[0m] - Manually setting GraphView input data type with provided parameters:
+[[34mINFO[0m]   	* input#0 float32
+[[31mERROR[0m] - Undefined mandatory input#0 for node [[1m[3m[0m - ([1m[3mPop[0m)]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[31mERROR[0m] - Connection mismatch: Input#1 of node [[1m[3m[0m ([1m[3mGemm[0m)] -> Output#0 of node [[1m[3m[0m - ([1m[3mProducer[0m)]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[31mERROR[0m] - Connection mismatch: Input#1 of node [[1m[3m[0m ([1m[3mGemm[0m)] -> Output#0 of node [[1m[3m[0m - ([1m[3mProducer[0m)]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[31mERROR[0m] - Connection mismatch: Input#1 of node [[1m[3m[0m ([1m[3mGemm[0m)] -> Output#0 of node [[1m[3m[0m - ([1m[3mProducer[0m)]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[31mERROR[0m] - Connection mismatch: Input#1 of node [[1m[3m[0m ([1m[3mGemm[0m)] -> Output#0 of node [[1m[3m[0m - ([1m[3mProducer[0m)]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Starting Leaky(forward)(fixed)
+[[33mWARNING[0m] - No Node named _sub in the current GraphView .
+[[33mWARNING[0m] - Shape operator output type was forcibly set to int64, as it is the only supported type.
+[[33mWARNING[0m]   If you require the shape in float32, consider appending a Cast operator with the desired
+[[33mWARNING[0m]   type.
+[[33mWARNING[0m] - Remaining consumers: ["_input (Identity#0)"].
+[[34mINFO[0m] - Reasons:
+[[34mINFO[0m] - - No data available for node _input (Identity#0) input #0. [38;2;000;128;000mThe input is an upper node input
+[[34mINFO[0m]   and is connected to a Node.[0m
+[[34mINFO[0m]     ↳ Available data is 10:1, but 10:1 was already consumed and 10:1 more is required.
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - Printing Tensor
+[[ 1.00000, 1.00000, 1.00000, 1.00000, 1.00000],
+ [ 1.00000, 1.00000, 1.00000, 1.00000, 1.00000]]
+[[34mINFO[0m] - No custom impl, running mSched forward
+[[34mINFO[0m] - number of elements over time spent: 3.463917525773196
+[[34mINFO[0m] - total time: 97μs
+[[34mINFO[0m] - number of elements over time spent: 1.675
+[[34mINFO[0m] - total time: 80μs
+[[34mINFO[0m] - number of elements over time spent: 4.956175298804781
+[[34mINFO[0m] - total time: 251μs
+[[[  -6,   1],
+  [   0,  -3]],
+
+ [[ -49,   6],
+  [   0,  -4]]]
+[[31mERROR[0m] - Assertion failed: impl() && other.impl() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/data/Tensor.cpp:364
+===============================================================================
+All tests passed (2929 assertions in 145 test cases)
+

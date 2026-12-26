@@ -1,0 +1,49 @@
+...............................                                          [100%]
+graine : crc32(nom) + 0
+31 passed in 104.35s (0:01:44)
+t/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: EqualHigher_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: SumBatch_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: SumDoubleBroadcast_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: SumHigher_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: MatMulSimpleBroadcast_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[33mWARNING[0m] - Transpose: specified output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: Pow_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: ReduceMin2Axes_minimal_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: ReduceMinAllAxes_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: ReLU_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: Sigmoid_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: SoftmaxBatch_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node split (of type Split) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Split_Splits_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: Sqrt_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node producer (of type Producer) to backend 
+[[33mWARNING[0m] - Transpose: specified output format (NCW) differs from inferred one (CHW)
+[[94mNOTICE[0m] - Generated memory management info at: Sub_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unfold2d (of type Unfold2D) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: unfold2d_4_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unsqueeze (of type Unsqueeze) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Unsqueeze_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

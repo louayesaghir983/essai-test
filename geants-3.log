@@ -1,0 +1,52 @@
+x                                                                        [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/geants-3/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/geants-3/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+353 deselected, 1 xfailed, 2 warnings in 5.05s
+neArgMax applied in 0.000015 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveDropOut
+[[94mNOTICE[0m] - RemoveDropOut applied in 0.000006 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveFlatten
+[[94mNOTICE[0m] - RemoveFlatten applied in 0.000009 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveIdempotent
+[[94mNOTICE[0m] - RemoveIdempotent applied in 0.000030 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveSilentQuantizers
+[[94mNOTICE[0m] - RemoveSilentQuantizers applied in 0.000167 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: ConvertReduceMeanGlobalAveragePooling
+[[94mNOTICE[0m] - ConvertReduceMeanGlobalAveragePooling applied in 0.000006 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: RemoveIdentity
+[[94mNOTICE[0m] - RemoveIdentity applied in 0.000012 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]
+[[94mNOTICE[0m] - Applying recipe: FuseDuplicateProducers
+[[94mNOTICE[0m] - FuseDuplicateProducers applied in 0.000010 seconds
+[[33mWARNING[0m] - Missing dimensions for mandatory graph input#1 (matching input#1 of node [[1m[3mBitShift_0[0m] -
+[[33mWARNING[0m]   [[1m[3mBitShift[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mBitShift_0[0m - ([1m[3mBitShift[0m)]

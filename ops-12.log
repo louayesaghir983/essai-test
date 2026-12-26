@@ -1,0 +1,53 @@
+.....x.............s............x...........................x.s......... [ 97%]
+x.                                                                       [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-12/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-12/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+68 passed, 2 skipped, 1 deselected, 4 xfailed, 2 warnings in 698.98s (0:11:38)
+e: FuseConsecutiveAdds
+[[94mNOTICE[0m] - FuseConsecutiveAdds applied in 0.000018 seconds
+[[94mNOTICE[0m] - Applying recipe: DeferResizePastSum
+[[94mNOTICE[0m] - DeferResizePastSum applied in 0.000009 seconds
+[[94mNOTICE[0m] - Applying recipe: NopCast
+[[94mNOTICE[0m] - NopCast applied in 0.000009 seconds
+[[94mNOTICE[0m] - Applying recipe: NopConcat
+[[94mNOTICE[0m] - NopConcat applied in 0.000006 seconds
+[[94mNOTICE[0m] - Applying recipe: NopElemWise
+[[33mWARNING[0m] - NopAddOr has match of size : 0
+[[94mNOTICE[0m] - NopElemWise applied in 0.000038 seconds
+[[94mNOTICE[0m] - Applying recipe: NopFlatten
+[[94mNOTICE[0m] - NopFlatten applied in 0.000007 seconds
+[[94mNOTICE[0m] - Applying recipe: NopPad
+[[94mNOTICE[0m] - NopPad applied in 0.000006 seconds
+[[94mNOTICE[0m] - Applying recipe: NopReshape
+[[94mNOTICE[0m] - NopReshape applied in 0.000005 seconds
+[[94mNOTICE[0m] - Applying recipe: NopSplit
+[[94mNOTICE[0m] - NopSplit applied in 0.000005 seconds
+[[94mNOTICE[0m] - Applying recipe: NopTranspose
+[[94mNOTICE[0m] - NopTranspose applied in 0.000005 seconds
+[[94mNOTICE[0m] - Applying recipe: NopMonotoneArgMax
+[[94mNOTICE[0m] - NopMonotoneArgMax applied in 0.000016 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveDropOut
+[[94mNOTICE[0m] - RemoveDropOut applied in 0.000005 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveFlatten
+[[94mNOTICE[0m] - RemoveFlatten applied in 0.000009 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveIdempotent
+[[94mNOTICE[0m] - RemoveIdempotent applied in 0.000030 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveSilentQuantizers
+[[94mNOTICE[0m] - RemoveSilentQuantizers applied in 0.000268 seconds
+[[94mNOTICE[0m] - Applying recipe: ConvertReduceMeanGlobalAveragePooling
+[[94mNOTICE[0m] - ConvertReduceMeanGlobalAveragePooling applied in 0.000006 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveIdentity
+[[94mNOTICE[0m] - RemoveIdentity applied in 0.000012 seconds
+[[94mNOTICE[0m] - Applying recipe: FuseDuplicateProducers
+[[94mNOTICE[0m] - FuseDuplicateProducers applied in 0.000008 seconds
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[31mERROR[0m] - Assertion failed: axis >= 0 && axis < getInput(0)->nbDims() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Slice.cpp:259

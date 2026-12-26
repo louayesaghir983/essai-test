@@ -1,0 +1,56 @@
+......xx..............x...........xxx......x                             [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-1/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-1/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+test_operators.py::test_ok[MaxPool_shape.[2,3]HW.[64,32]]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:60: RuntimeWarning: divide by zero encountered in divide
+    f"rtol = {np.sum(np.abs(np.subtract(actual, expected)/expected))/equality.size}, "
+
+test_operators.py::test_ok[MaxPool_shape.[2,3]HW.[64,32]]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:73: RuntimeWarning: divide by zero encountered in scalar divide
+    f"\t| rdiff={np.abs((actual_val - expected_val)/expected_val):.5E}"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+37 passed, 1 deselected, 7 xfailed, 4 warnings in 528.33s (0:08:48)
+OTICE[0m] - DeferResizePastSum applied in 0.000012 seconds
+[[94mNOTICE[0m] - Applying recipe: NopCast
+[[94mNOTICE[0m] - NopCast applied in 0.000017 seconds
+[[94mNOTICE[0m] - Applying recipe: NopConcat
+[[94mNOTICE[0m] - NopConcat applied in 0.000012 seconds
+[[94mNOTICE[0m] - Applying recipe: NopElemWise
+[[33mWARNING[0m] - NopAddOr has match of size : 0
+[[94mNOTICE[0m] - NopElemWise applied in 0.000066 seconds
+[[94mNOTICE[0m] - Applying recipe: NopFlatten
+[[94mNOTICE[0m] - NopFlatten applied in 0.000012 seconds
+[[94mNOTICE[0m] - Applying recipe: NopPad
+[[94mNOTICE[0m] - NopPad applied in 0.000009 seconds
+[[94mNOTICE[0m] - Applying recipe: NopReshape
+[[94mNOTICE[0m] - NopReshape applied in 0.000010 seconds
+[[94mNOTICE[0m] - Applying recipe: NopSplit
+[[94mNOTICE[0m] - NopSplit applied in 0.000014 seconds
+[[94mNOTICE[0m] - Applying recipe: NopTranspose
+[[94mNOTICE[0m] - NopTranspose applied in 0.000012 seconds
+[[94mNOTICE[0m] - Applying recipe: NopMonotoneArgMax
+[[94mNOTICE[0m] - NopMonotoneArgMax applied in 0.000028 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveDropOut
+[[94mNOTICE[0m] - RemoveDropOut applied in 0.000010 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveFlatten
+[[94mNOTICE[0m] - RemoveFlatten applied in 0.000017 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveIdempotent
+[[94mNOTICE[0m] - RemoveIdempotent applied in 0.000054 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveSilentQuantizers
+[[94mNOTICE[0m] - RemoveSilentQuantizers applied in 0.000285 seconds
+[[94mNOTICE[0m] - Applying recipe: ConvertReduceMeanGlobalAveragePooling
+[[94mNOTICE[0m] - ConvertReduceMeanGlobalAveragePooling applied in 0.000010 seconds
+[[94mNOTICE[0m] - Applying recipe: RemoveIdentity
+[[94mNOTICE[0m] - RemoveIdentity applied in 0.000022 seconds
+[[94mNOTICE[0m] - Applying recipe: FuseDuplicateProducers
+[[94mNOTICE[0m] - FuseDuplicateProducers applied in 0.000015 seconds
+[[94mNOTICE[0m] - Compiling the export (arch=host)

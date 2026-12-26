@@ -1,0 +1,17 @@
+......x...................s..........x.x.............x..........         [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-17/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-17/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+59 passed, 1 skipped, 4 xfailed, 2 warnings in 87.20s (0:01:27)
+ - Missing dimensions for mandatory graph input#2 (matching input#2 of node [[1m[3mSum_0[0m] -
+[[33mWARNING[0m]   [[1m[3mSum[0m])
+[[31mERROR[0m] - Missing mandatory input#1 for node [[1m[3mSum_0[0m - ([1m[3mSum[0m)]
+[[94mNOTICE[0m] - Compiling the export (arch=host)

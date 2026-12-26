@@ -1,0 +1,53 @@
+......                                                                   [100%]
+graine : crc32(nom) + 0
+6 passed in 5.73s
+[[33mWARNING[0m] - The aidge_export_cpp.export() function is deprecated.
+[[33mWARNING[0m]   Please use the aidge_core.export_utils.export() function instead.
+[[33mWARNING[0m]   You'll find export examples here : aidge/examples/exports/<model>/
+[[33mWARNING[0m]   Falling back to core.export() function using `adapt_graph_legacy`...
+[[33mWARNING[0m] - The input 0 holds a 2D tensor but is formatted as `Default` which could lead to
+[[33mWARNING[0m]   undefined befavior.
+[[33mWARNING[0m]   Please specify the input dformat before running the export() function.
+[[33mWARNING[0m] - Module aidge_backend_cuda not found. Install it or disable the `cuda` option. Falling
+[[33mWARNING[0m]   back to aidge_backend_cpu.
+[[94mNOTICE[0m] - === Applying generic graph pre process ===
+[[94mNOTICE[0m] - Selected optimization level : 2
+[[94mNOTICE[0m] - └ The export config or the graph may be changed, and this may impact the accuracy.
+[[94mNOTICE[0m] - === Pre process applied ! ===
+[[94mNOTICE[0m] - Using adapt_graph_legacy to prepare the graph for export. The default adapt_graph
+[[94mNOTICE[0m]   pipeline may produce better optimizations.
+[[33mWARNING[0m] - The mandatory input 0 of the node fc0[FC] has a `default` dformat which may lead to
+[[33mWARNING[0m]   unexpected behavior.
+[[33mWARNING[0m]   Please set the dformat for each input before running `adapt_graph_legacy`.
+[[94mNOTICE[0m] - === Applying generic graph post process ===
+[[94mNOTICE[0m] - === Post process applied ! ===
+[[94mNOTICE[0m] - Preparing the export for the selected target : host
+[[94mNOTICE[0m] - Supported export libs for the PE's: ['export_cpp']
+[[94mNOTICE[0m] - Generated memory management info at: /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/autres-0/tmp/pytest-of-runner/pytest-0/test_legacy_export_with_inputs0/export/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[33mWARNING[0m] - The aidge_export_cpp.export() function is deprecated.
+[[33mWARNING[0m]   Please use the aidge_core.export_utils.export() function instead.
+[[33mWARNING[0m]   You'll find export examples here : aidge/examples/exports/<model>/
+[[33mWARNING[0m]   Falling back to core.export() function using `adapt_graph_legacy`...
+[[33mWARNING[0m] - The input 0 holds a 2D tensor but is formatted as `Default` which could lead to
+[[33mWARNING[0m]   undefined befavior.
+[[33mWARNING[0m]   Please specify the input dformat before running the export() function.
+[[33mWARNING[0m] - Module aidge_backend_cuda not found. Install it or disable the `cuda` option. Falling
+[[33mWARNING[0m]   back to aidge_backend_cpu.
+[[94mNOTICE[0m] - === Applying generic graph pre process ===
+[[94mNOTICE[0m] - === Pre process applied ! ===
+[[94mNOTICE[0m] - Using adapt_graph_legacy to prepare the graph for export. The default adapt_graph
+[[94mNOTICE[0m]   pipeline may produce better optimizations.
+[[33mWARNING[0m] - The mandatory input 0 of the node fc0[FC] has a `default` dformat which may lead to
+[[33mWARNING[0m]   unexpected behavior.
+[[33mWARNING[0m]   Please set the dformat for each input before running `adapt_graph_legacy`.
+[[94mNOTICE[0m] - === Applying generic graph post process ===
+[[94mNOTICE[0m] - === Post process applied ! ===
+[[94mNOTICE[0m] - Preparing the export for the selected target : host
+[[94mNOTICE[0m] - Supported export libs for the PE's: ['export_cpp']
+[[94mNOTICE[0m] - Generated memory management info at: /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/autres-0/tmp/pytest-of-runner/pytest-0/test_legacy_export_uses_graph_0/export/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[33mWARNING[0m] - The aidge_export_cpp.export() function is deprecated.
+[[33mWARNING[0m]   Please use the aidge_core.export_utils.export() function instead.
+[[33mWARNING[0m]   You'll find export examples here : aidge/examples/exports/<model>/
+[[33mWARNING[0m]   Falling back to core.export() function using `adapt_graph_legacy`...

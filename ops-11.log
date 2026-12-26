@@ -1,0 +1,26 @@
+......x..............sx...........xxx...x.....x.....                     [100%]
+=============================== warnings summary ===============================
+test_operators.py:24
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-11/export_cpp/test_operators.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+test_operators.py:25
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/ops-11/export_cpp/test_operators.py:25: PytestUnknownMarkWarning: Unknown pytest.mark.cpu_only - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.cpu_only,
+
+test_operators.py::test_ok[MaxPool_shape.[1]C.32]
+test_operators.py::test_ok[MaxPool_shape.[2]H.8]
+test_operators.py::test_ok[MaxPool_attributes.dilation.non_uniform.[2,1]]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:60: RuntimeWarning: divide by zero encountered in divide
+    f"rtol = {np.sum(np.abs(np.subtract(actual, expected)/expected))/equality.size}, "
+
+test_operators.py::test_ok[MaxPool_shape.[1]C.32]
+test_operators.py::test_ok[MaxPool_shape.[2]H.8]
+test_operators.py::test_ok[MaxPool_attributes.dilation.non_uniform.[2,1]]
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_benchmark/utils/tensor_utils.py:73: RuntimeWarning: divide by zero encountered in scalar divide
+    f"\t| rdiff={np.abs((actual_val - expected_val)/expected_val):.5E}"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+graine : crc32(nom) + 0
+44 passed, 1 skipped, 7 xfailed, 8 warnings in 484.08s (0:08:04)
+ailed: strideDim != 0 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/AvgPooling.cpp:122

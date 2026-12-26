@@ -1,0 +1,27 @@
+........................................................................ [ 28%]
+....................................................................... [ 55%]
+.................................................................... [ 82%]
+..............................................                           [100%]
+257 passed, 1805 subtests passed in 7.50s
+4b6b800e40a45ef80c729b6e3bbcc039db182365).
+[[33mWARNING[0m] - Module aidge_backend_cuda not found. Install it or disable the `cuda` option. Falling
+[[33mWARNING[0m]   back to aidge_backend_cpu.
+[[31mERROR[0m] - Impossible to run the tests, the graph has several mandatory inputs                 (0)
+[[94mNOTICE[0m] - Preparing the export for the selected target : host
+[[94mNOTICE[0m] - Supported export libs for the PE's: <MagicMock name='mock.device.lib'
+[[94mNOTICE[0m]   id='140468253775056'>
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[31mERROR[0m] - Missing mandatory input#0 for node [[1m[3mInput[0m - ([1m[3mIdentity[0m)]
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[33mWARNING[0m] - Reshape_Op: unable to forwardDims() because output dims are data dependent on input#1
+[[31mERROR[0m] - Assertion failed: mImpl != nullptr in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Operator.cpp:96
+[[33mWARNING[0m] - GenericOperator: cannot compute output dims, no ComputeDimsFunc function provided.
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   test_axes_defined_via_attribute
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   test_axes_defined_via_tensor_input
+[[31mERROR[0m] - Assertion failed: self.size() == 1 in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/python_binding/data/pybind_Tensor.cpp:1764

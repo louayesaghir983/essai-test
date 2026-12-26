@@ -1,0 +1,24 @@
+...................................                                      [100%]
+graine : crc32(nom) + 0
+35 passed in 126.01s (0:02:06)
+] - Unable to adapt node producer (of type Producer) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: select_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: Softmax_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node squeeze (of type Squeeze) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Squeeze_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node squeeze (of type Squeeze) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Squeeze_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node stack (of type Stack) to backend 
+[[94mNOTICE[0m] - Unable to adapt node identity (of type Identity) to backend 
+[[94mNOTICE[0m] - Unable to adapt node pop (of type Pop) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Stack_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Generated memory management info at: SVMRegressor_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Unable to adapt node unsqueeze (of type Unsqueeze) to backend 
+[[94mNOTICE[0m] - Generated memory management info at: Unsqueeze_dtype.float32_test/stats/memory_info.png
+[[94mNOTICE[0m] - Compiling the export (arch=host)

@@ -1,0 +1,33 @@
+.                                                                        [100%]
+=============================== warnings summary ===============================
+test_model_zoo.py:226
+  /home/runner/work/essai-test/essai-test/aidge/.cbuild/tests/run/zoo-0/onnx/test_model_zoo.py:226: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.integration
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 21 deselected, 1 warning in 29.78s
+[[94mNOTICE[0m] - 
+[[94mNOTICE[0m]   Downloaded ConvNeXt.onnx successfully
+[[94mNOTICE[0m]   (sha256:af9998c4d321e4088af81155107e214ec38e75cf0bac5befb130f51a212f9fc2).
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)
+[[33mWARNING[0m] - Transpose: specified output format (NCHW) differs from inferred one (NHWC)

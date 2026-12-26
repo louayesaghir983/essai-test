@@ -92,14 +92,14 @@ jobs:
           pip install -q --no-deps roues/*.whl
           ccache -M ${{ matrix.suite == 'cpp' && '2G' || '400M' }}
       - name: swap for the heavy tests
-        if: matrix.suite == 'zoo' || matrix.suite == 'geants'
+        if: matrix.suite == 'zoo' || matrix.suite == 'geants' || matrix.suite == 'exemples'
         run: |
           df -h / /mnt | cat
           sudo fallocate -l 16G /swap_tests && sudo chmod 600 /swap_tests && sudo mkswap /swap_tests && sudo swapon /swap_tests
           free -h
       - name: tests
         shell: bash
-        run: if [ ${{ matrix.suite }} = cpp ]; then bash outils/cpp.sh aidge ${{ matrix.parts }}; else bash outils/partie.sh aidge ${{ matrix.suite }} ${{ matrix.n }} ${{ matrix.np }} ${{ matrix.parts }}; fi
+        run: if [ ${{ matrix.suite }} = cpp ]; then bash outils/cpp.sh aidge ${{ matrix.parts }}; elif [[ ' exemples hasard reels ' == *' ${{ matrix.suite }} '* ]]; then bash outils/severe.sh aidge ${{ matrix.suite }} ${{ matrix.parts }}; else bash outils/partie.sh aidge ${{ matrix.suite }} ${{ matrix.n }} ${{ matrix.np }} ${{ matrix.parts }}; fi
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: "journaux-${{ matrix.nom }}", path: journaux, retention-days: 5 }

@@ -1,0 +1,2 @@
+[resnet18-fp32] PASSED
+[resnet18-int8] PASSED

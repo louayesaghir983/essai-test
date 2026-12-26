@@ -1,0 +1,132 @@
+diff --git a/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/ResizeImpl_kernels.hpp b/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/ResizeImpl_kernels.hpp
+index e3f7d1961cb350e11c939d13571ea6f915986d1f..68c41b76d721f62e5631e3755595c8bbe712ed54 100644
+--- a/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/ResizeImpl_kernels.hpp
++++ b/aidge/aidge_backend_cpu/include/aidge/backend/cpu/operator/ResizeImpl_kernels.hpp
+@@ -25,6 +25,7 @@
+ #include <aidge/utils/Profiler.hpp>
+ 
+ #include <cmath>
++#include <cstddef>
+ #include <cstdint>
+ #include <numeric>
+ 
+@@ -39,6 +40,92 @@ auto out_of_bounds = [](const std::vector<float> &coords) {
+     return false;
+ };
+ 
++/**
++ * @brief Nearest neighbour resize, with edge padding.
++ * The input coordinate along a dimension only depends on the output coordinate
++ * along the same dimension, so it is computed once per dimension.
++ */
++template <typename IO>
++void resizeNearest(
++    const IO *input,
++    const std::vector<float> &roi,
++    const std::vector<DimSize_t> &inputDims,
++    const std::vector<DimSize_t> &outputDims,
++    const std::vector<float> &scales,
++    const Interpolation::CoordinateTransformation coordTransfoMode,
++    const Interpolation::Mode interpMode,
++    const float extrapolationVal,
++    IO *output)
++{
++    const std::size_t nbDims = outputDims.size();
++    // offsets[d][k]: offset in the input for the output coordinate k along the
++    // dimension d, or -1 if it is outside of the region of interest
++    std::vector<std::vector<std::ptrdiff_t>> offsets(nbDims);
++    std::size_t inputStride = 1;
++    for (std::size_t d = nbDims; d-- > 0;) {
++        offsets[d].resize(outputDims[d]);
++        std::vector<DimSize_t> coordOut(nbDims, 0);
++        for (std::size_t k = 0; k < outputDims[d]; ++k) {
++            coordOut[d] = k;
++            float coord =
++                Interpolation::untransformCoordinates(coordOut,
++                                                      inputDims,
++                                                      outputDims,
++                                                      scales,
++                                                      coordTransfoMode,
++                                                      roi)[d];
++            if (std::isnan(coord)) {
++                offsets[d][k] = -1;
++                continue;
++            }
++            if (interpMode == Interpolation::Mode::Ceil) {
++                coord = std::ceil(coord);
++            } else if (interpMode == Interpolation::Mode::Floor) {
++                coord = std::floor(coord);
++            } else if (interpMode == Interpolation::Mode::RoundPreferCeil) {
++                coord = std::floor(coord + 0.5f);
++            } else { // Interpolation::Mode::RoundPreferFloor
++                coord = std::ceil(coord - 0.5f);
++            }
++            const std::size_t coordIn =
++                coord < 0
++                    ? 0
++                    : (coord >= inputDims[d] ? inputDims[d] - 1
++                                             : static_cast<std::size_t>(coord));
++            offsets[d][k] = static_cast<std::ptrdiff_t>(coordIn * inputStride);
++        }
++        inputStride *= inputDims[d];
++    }
++
++    const std::vector<std::ptrdiff_t> &lineOffsets = offsets[nbDims - 1];
++    const std::size_t lineSize = outputDims[nbDims - 1];
++    std::size_t nbLines = 1;
++    for (std::size_t d = 0; d + 1 < nbDims; ++d) {
++        nbLines *= outputDims[d];
++    }
++
++#ifdef _OPENMP
++#pragma omp parallel for if (nbLines * lineSize > 1024)
++#endif
++    for (int line = 0; line < static_cast<int>(nbLines); ++line) {
++        std::size_t remaining = static_cast<std::size_t>(line);
++        std::ptrdiff_t base = 0;
++        bool outside = false;
++        for (std::size_t d = nbDims - 1; d-- > 0;) {
++            const std::ptrdiff_t offset = offsets[d][remaining % outputDims[d]];
++            remaining /= outputDims[d];
++            outside = outside || offset < 0;
++            base += offset;
++        }
++        IO *lineOut = output + static_cast<std::size_t>(line) * lineSize;
++        for (std::size_t k = 0; k < lineSize; ++k) {
++            lineOut[k] = (outside || lineOffsets[k] < 0)
++                             ? static_cast<IO>(extrapolationVal)
++                             : input[base + lineOffsets[k]];
++        }
++    }
++}
++
+ template <typename IO>
+ void ResizeImpl_cpu_forward_kernel(
+     const void *input_,
+@@ -66,6 +153,26 @@ void ResizeImpl_cpu_forward_kernel(
+                                                 1,
+                                                 std::multiplies<DimSize_t>());
+ 
++    const bool isNearest =
++        (interpMode == Interpolation::Mode::Ceil) ||
++        (interpMode == Interpolation::Mode::Floor) ||
++        (interpMode == Interpolation::Mode::RoundPreferCeil) ||
++        (interpMode == Interpolation::Mode::RoundPreferFloor);
++    if (isNearest && paddingMode == PaddingMode::Edge && outputLen > 0 &&
++        !outputDims.empty())
++    {
++        resizeNearest<IO>(input,
++                          roi,
++                          inputDims,
++                          outputDims,
++                          scales,
++                          coordTransfoMode,
++                          interpMode,
++                          extrapolationVal,
++                          output);
++        return;
++    }
++
+ #ifdef _OPENMP
+ #pragma omp parallel for if (outputLen >= 16)
+ #endif

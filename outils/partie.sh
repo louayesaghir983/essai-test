@@ -20,6 +20,12 @@ une(){ i=$1; a=$SECONDS
     *) echo "suite inconnue : $s"; return 2 ;;
   esac
   d=$R/.cbuild/tests/run/$s-$i; rm -rf "$d"; mkdir -p "$d/tmp"; cp -r "$R/aidge/aidge_$m/aidge_$m/unit_tests" "$d/$m"; cd "$d/$m" || return 2
+  # Modèles pris avec plusieurs essais : GitHub refuse parfois un téléchargement (503) et le test échoue pour rien
+  [ $s = onnx ] && python - <<'P' | while read -r f u; do curl -fsSL --remove-on-error --retry 6 --retry-all-errors --retry-max-time 240 -o "$f" "$u"; done
+import re
+t=open("test_onnx_inputs_outputs.py").read()
+for f,u in re.findall(r'"(\w+)": \{\s*"url": "([^"]+)"',t): print(f+".onnx",u)
+P
   [ $s = zoo ] && export SHARD=0/1 || export SHARD=$i/$n
   export TMPDIR=$d/tmp OMP_NUM_THREADS=1 PYTHONPATH=$O/plug
   export CMAKE_CXX_COMPILER_LAUNCHER=ccache CMAKE_C_COMPILER_LAUNCHER=ccache CCACHE_BASEDIR=$R CCACHE_NOHASHDIR=1

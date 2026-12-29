@@ -61,7 +61,7 @@ jobs:
   tests:
     needs: compile
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: ${{ matrix.nom == 'zoo-a' && 30 || 90 }}
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.compile.outputs.matrice) }}

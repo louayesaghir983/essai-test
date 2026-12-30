@@ -7,9 +7,9 @@ prend(){ curl -fsSL --retry 5 --retry-delay 5 -o "$MODELES/$1" "$2" || { echo "T
 fin(){ echo "$1 rc=$f $((SECONDS-a)) s : $2" | tee "$J/$1.bilan"; exit $f; }
 case $s in
  exemples)
-  K=("yolov8m" "resnet18" "not yolov8m and not resnet18"); pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torchvision==0.29.2 pandas==3.1.2 pyarrow==27.0.0 || f=1
+  K=("yolov8m" "resnet18" "not yolov8m and not resnet18"); bash "$O/installe.sh" pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torchvision==0.29.2 pandas==3.1.2 pyarrow==27.0.0 || f=1
   if [ "$k" = 2 ]; then # lenet lit MNIST avec aidge_backend_opencv
-   sudo apt-get install -y -qq libopencv-dev > /dev/null; pip install -q numpy==2.1.3 "scikit-build-core>=0.11" "pybind11>=3.0" pybind11-stubgen
+   bash "$O/installe.sh" apt install -y -qq libopencv-dev > /dev/null || f=1; bash "$O/installe.sh" pip install -q numpy==2.1.3 "scikit-build-core>=0.11" "pybind11>=3.0" pybind11-stubgen || f=1
    export LD_LIBRARY_PATH=$(python -c "import sysconfig;print(sysconfig.get_paths()['purelib'])")/aidge_core:$LD_LIBRARY_PATH
    pip install -q --no-deps --no-build-isolation "$R/aidge/aidge_backend_opencv" > "$J/build-opencv.log" 2>&1 || { tail -20 "$J/build-opencv.log"; f=1; }
   fi

@@ -19,7 +19,7 @@ une(){ i=$1; a=$SECONDS
     autres) m=export_cpp; A=($(cd "$R/aidge/aidge_export_cpp/aidge_export_cpp/unit_tests" && ls test_*.py | grep -vxE 'test_(operators|export|examples|sbc_benchmark)\.py')) ;;
     *) echo "suite inconnue : $s"; return 2 ;;
   esac
-  d=$R/.cbuild/tests/run/$s-$i; rm -rf "$d"; mkdir -p "$d/tmp"; cp -r "$R/aidge/aidge_$m/aidge_$m/unit_tests" "$d/$m"; cd "$d/$m" || return 2
+  d=$R/.cbuild/tests/run/$s-$i; rm -rf "$d"; mkdir -p "$d/tmp"; cp -r "$R/aidge/aidge_$m/aidge_$m/unit_tests" "$d/$m"; [ $m = export_cpp ] && ln -sfn "$R/aidge/aidge_export_cpp/aidge_export_cpp/"{kernels,static,templates} "$d/"; cd "$d/$m" || return 2
   # Modèles pris avec plusieurs essais : GitHub refuse parfois un téléchargement (503) et le test échoue pour rien
   [ $s = onnx ] && python - <<'P' | while read -r f u; do curl -fsSL --remove-on-error --retry 6 --retry-all-errors --retry-max-time 240 -o "$f" "$u"; done
 import re

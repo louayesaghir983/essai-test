@@ -12,4 +12,6 @@ V=$(dirname "$2")/severe_dev; for c in "$1"/severe-*.cas; do [ -e "$c" ] || cont
   tri(){ awk 'NR==FNR{v[$0]=1;next} !($1" "$2 in v)' "$V/variables.txt" "$1" | sort; }; e=$(diff <(tri "$r") <(tri "$c") | grep '^[<>]'); [ -z "$e" ] && echo "$(basename "$c" .cas) : comme dev, cas par cas" || { echo "$(basename "$c" .cas) : DIFFÉRENT de dev, à lire (< dev, > cette version)"; df=1; echo "$e" | head -30; }; done
 for b in "$1"/{exemples,hasard,reels}-*.bilan; do [ -e "$b" ] && ! grep -q 'rc=0 ' "$b" && { echo "SÉVÈRE EN ÉCHEC : $(cat "$b")"; f=1; }; done
 x=$(grep -ahE '^(SUB)?(FAILED|ERROR)[ (]' "$1"/*.log 2>/dev/null | grep -vE "$C" | cut -c1-200 | sort -u); [ -n "$x" ] && { echo "ÉCHECS NON CONNUS :"; echo "$x" | head -40; f=1; }
+# une installation impossible : la série n'est jamais validée, même si les tests joués passent
+i=$(cat "$1"/installation-*.echec 2>/dev/null | cut -c1-200 | sort -u); [ -n "$i" ] && { echo "INSTALLATION EN ÉCHEC, à rejouer (série non validée, les échecs ci-dessus peuvent venir de là) :"; echo "$i"; f=1; }
 [ $f = 0 ] && echo "BON${df:+, MAIS SÉVÈRE DIFFÉRENT DE DEV (à lire)} : seul échec possible, test_div-13 (connu)"; exit $f

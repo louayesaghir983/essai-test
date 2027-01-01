@@ -1,6 +1,6 @@
 #!/bin/bash
 # Usage : installe.sh <apt|pip> <arguments d'apt-get ou de pip>
-# 3 essais de 5 min au plus : une installation figée est arrêtée puis reprise. Après 3 échecs, code 1.
+# 3 essais de 5 min au plus : une installation figée est arrêtée puis reprise. Après 3 échecs, code 1 et trace journaux/installation-*.echec, lue par bilan.sh.
 q=$1; shift; d=${DELAI_INSTALL:-300}
 for i in 1 2 3; do
   a=$SECONDS
@@ -10,4 +10,5 @@ for i in 1 2 3; do
   [ "$q" = apt ] && sudo timeout -k 30 "$d" dpkg --configure -a >&2
   [ $i = 3 ] || sleep "${PAUSE_INSTALL:-10}"
 done
-echo "ÉCHEC : INSTALLATION impossible après 3 essais : $q $*" >&2; exit 1
+echo "ÉCHEC : INSTALLATION impossible après 3 essais : $q $*" >&2
+J=$(dirname "$(readlink -f "$0")")/../journaux; mkdir -p "$J"; echo "$q $*" > "$J/installation-$(date +%s%N)-$$.echec"; exit 1

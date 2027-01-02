@@ -1,0 +1,15 @@
+[    0 s] onnxruntime [(1, 10)]
+[[31mERROR[0m] - Assertion failed: !getInput(0)->isEmpty() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Transpose.cpp:48
+[[31mERROR[0m] - Assertion failed: !getInput(0)->isEmpty() in /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_core/src/operator/Transpose.cpp:48
+Traceback (most recent call last):
+  File "/home/runner/work/essai-test/essai-test/outils/severe/comparer_export.py", line 18, in <module>
+    a.export_utils.export(graph=g, config=c, input_tensors=[t]); dit("exporté")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_core/export_utils/export.py", line 827, in export
+    ctx = prepare_export(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_core/export_utils/export.py", line 385, in prepare_export
+    adapt_graph(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_core/export_utils/adapt_graph.py", line 744, in adapt_graph
+    constant_folding(graph, backends=backends, constant_producer=True)
+RuntimeError: Not applicable on scalars.

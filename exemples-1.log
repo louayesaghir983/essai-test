@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+rootdir: /home/runner/work/essai-test/essai-test/aidge/aidge/aidge_export_cpp
+configfile: pyproject.toml
+plugins: platformdirs-4.16.0
+collecting ... collected 7 items / 5 deselected / 2 selected
+
+../aidge/aidge/aidge_export_cpp/aidge_export_cpp/unit_tests/test_examples.py::test_example_scripts_run_without_error[resnet18-fp32] PASSED [ 50%]
+../aidge/aidge/aidge_export_cpp/aidge_export_cpp/unit_tests/test_examples.py::test_example_scripts_run_without_error[resnet18-int8] PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../../../../opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/_pytest/python.py:144
+  /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/_pytest/python.py:144: PytestRemovedIn10Warning: Passing a non-Collection iterable to parametrize is deprecated.
+  Test: aidge_export_cpp/unit_tests/test_examples.py::test_example_scripts_run_without_error, argvalues type: generator
+  Please convert to a list or tuple.
+  See https://docs.pytest.org/en/stable/deprecations.html#parametrize-iterators
+    metafunc.parametrize(*marker.args, **marker.kwargs, _param_mark=marker)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 2 passed, 5 deselected, 1 warning in 40.80s ==================
+[[94mNOTICE[0m] - Compiling the export (arch=host)
+[[94mNOTICE[0m] - Compiling the export (arch=host)

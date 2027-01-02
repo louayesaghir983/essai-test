@@ -1,0 +1,3 @@
+aidge_onnx /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_onnx/__init__.py
+PB 9005 [simplify_graph (absente) op17] INVALIDE from /tmp/tmp0jxsy9_q/m.onnx failed:Invalid model. Node input 'Clip_3_out0' is not a graph input, initializer, or output of a previous node. < Clip+Pad
+BILAN {'juste': 94, 'ort refuse': 1, 'PROBLEME': 1, 'base': 4}

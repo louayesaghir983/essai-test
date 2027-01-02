@@ -1,0 +1,5 @@
+aidge_onnx /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_onnx/__init__.py
+PB 9220 [constant_folding op17] INVALIDE from /tmp/tmpux0wyye2/m.onnx failed:Invalid model. Node input 'Clip_2_out0' is not a graph input, initializer, or output of a previous node. < Clip+Transpose+Sigmoid
+PB 9248 [matmul_to_fc op17] INVALIDE from /tmp/tmp6hgwo86c/m.onnx failed:Invalid model. Node input 'Clip_2_out0' is not a graph input, initializer, or output of a previous node. < Clip+Relu+Add
+PB 9280 [constant_folding op17] INVALIDE from /tmp/tmpymd0gd8_/m.onnx failed:Invalid model. Node input 'Clip_5_out0' is not a graph input, initializer, or output of a previous node. < Clip+Conv+Sigmoid+Pad+GlobalAveragePool
+BILAN {'juste': 92, 'PROBLEME': 3, 'base': 2, 'ort refuse': 3}

@@ -1,0 +1,4 @@
+[convnext-no-args] PASSED
+[lenet-fp32] PASSED
+[lenet-int8-wrap] PASSED
+[lenet-int8] PASSED

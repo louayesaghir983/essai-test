@@ -1,0 +1,18 @@
+exemples-0 rc=0 107 s : 1 passed sur 1
+exemples-1 rc=0 49 s : 2 passed sur 2
+exemples-2 rc=0 145 s : 4 passed sur 4
+hasard-0 rc=0 87 s : 94/88/92 justes, simplify_graph total 97 ok / 125
+reels-0 rc=0 121 s : 38 justes sur 40, exports : 1 justes sur 3
+severe-exemples-0 : comme dev, cas par cas
+severe-exemples-1 : comme dev, cas par cas
+severe-exemples-2 : comme dev, cas par cas
+severe-export : comme dev, cas par cas
+severe-hasard : comme dev, cas par cas
+severe-reels : comme dev, cas par cas
+severe-simplify : comme dev, cas par cas
+BON : seul échec possible, test_div-13 (connu)
+titre=81fdd78e7a
+base=a3866fafa401c2e073ec9dc4a1d7cd0a8bee11d6
+arbre=d06540dee0c59a80fe49ce96e694d88ea6c5206d
+suites=severe
+passage 53223928174

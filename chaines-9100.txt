@@ -1,0 +1,7 @@
+aidge_onnx /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/aidge_onnx/__init__.py
+PB 9101 [simplify_graph (absente) op17] INVALIDE from /tmp/tmp1k34040f/m.onnx failed:Invalid model. Node input 'Clip_5_out0' is not a graph input, initializer, or output of a previous node. < Clip+Slice
+PB 9136 [constant_folding op17] INVALIDE from /tmp/tmpylc8q5sk/m.onnx failed:Invalid model. Node input 'Clip_5_out0' is not a graph input, initializer, or output of a previous node. < Clip+Softmax+Pad+Conv
+PB 9141 [fuse_batchnorm op17] INVALIDE from /tmp/tmpyy0ovo54/m.onnx failed:Invalid model. Node input 'Clip_4_out0' is not a graph input, initializer, or output of a previous node. < Clip+Conv+Conv+AveragePool
+PB 9191 [simplify_graph (absente) op17] INVALIDE from /tmp/tmpa7y83na3/m.onnx failed:Invalid model. Node input 'Clip_4_out0' is not a graph input, initializer, or output of a previous node. < Clip+Conv+Pad
+PB 9199 [remove_flatten op17] INVALIDE from /tmp/tmpi90k7pry/m.onnx failed:Invalid model. Node input 'Clip_8_out0' is not a graph input, initializer, or output of a previous node. < Clip+Slice+Flatten+Split+Mul+Gemm
+BILAN {'juste': 88, 'PROBLEME': 5, 'base': 5, 'ort refuse': 2}

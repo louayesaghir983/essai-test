@@ -1,0 +1,5 @@
+[    0 s] onnxruntime [(1, 10)]
+[    1 s] exporté
+[    2 s] compilé
+[    2 s] exécuté en 0.0 s, code 0
+[    2 s] JUSTE sortie 0 (1, 10) lue en NC : écart max 5.96e-08, moyen 6.22e-09, amplitude 0.993, 10 valeurs

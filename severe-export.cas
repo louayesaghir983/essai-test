@@ -1,0 +1,3 @@
+export C++ mnist_legacy : code 0  1 JUSTE
+export C++ mnist : code 1  1 Not applicable on scalars
+export C++ yolo : code 1  1 Not applicable on scalars
